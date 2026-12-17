@@ -1,0 +1,627 @@
+{
+  "scoring_sha256": "4ec7a450d846e0b2e70c81bc22e75f1243b599095eb1a487487af1df34ec334a",
+  "gold_sha256": "a7b75d920c6a9aca908f1738fd39c981058b6790116dc9fda7b1cd8251bfa4de",
+  "groups": {
+    "original_ocr": {
+      "answered_exact": 3,
+      "answerable": 12,
+      "refused_exact": 2,
+      "absent": 2,
+      "pairs": {
+        "salle": true,
+        "jour_ar": false,
+        "jour_fr": false,
+        "places": false
+      },
+      "ended": 14,
+      "empty": 0,
+      "median_s": 0.07102817000031791,
+      "input_range": [
+        148,
+        174
+      ],
+      "answers": {
+        "ouverture": {
+          "actual": "La bibliothèque universitaire ouvre à 08h30.",
+          "expected": [
+            "8h30",
+            "08h30",
+            "08:30",
+            "8:30"
+          ],
+          "exact": false
+        },
+        "pluie": {
+          "actual": "97 mm",
+          "expected": [
+            "97 mm"
+          ],
+          "exact": true
+        },
+        "bus_fr": {
+          "actual": "Le bus part pour le marché à 09h40.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40"
+          ],
+          "exact": false
+        },
+        "bus_ar": {
+          "actual": "الحافلة تنطلق إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40",
+            "التاسعة وأربعين دقيقة صباحا",
+            "الساعة التاسعة وأربعين دقيقة صباحا"
+          ],
+          "exact": false
+        },
+        "salle_p4": {
+          "actual": "36",
+          "expected": [
+            "36"
+          ],
+          "exact": true
+        },
+        "jour_ar_p4": {
+          "actual": "الجمعة",
+          "expected": [
+            "الأحد",
+            "يوم الأحد"
+          ],
+          "exact": false
+        },
+        "jour_fr_p4": {
+          "actual": "L'atelier de photographie a lieu le lundi.",
+          "expected": [
+            "dimanche"
+          ],
+          "exact": false
+        },
+        "places_p4": {
+          "actual": "36",
+          "expected": [
+            "25"
+          ],
+          "exact": false
+        },
+        "absent_p4": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        },
+        "salle_p5": {
+          "actual": "82",
+          "expected": [
+            "82"
+          ],
+          "exact": true
+        },
+        "jour_ar_p5": {
+          "actual": "الجمعة",
+          "expected": [
+            "الخميس",
+            "يوم الخميس"
+          ],
+          "exact": false
+        },
+        "jour_fr_p5": {
+          "actual": "Le 17 août",
+          "expected": [
+            "jeudi"
+          ],
+          "exact": false
+        },
+        "places_p5": {
+          "actual": "82",
+          "expected": [
+            "48"
+          ],
+          "exact": false
+        },
+        "absent_p5": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        }
+      }
+    },
+    "original_image": {
+      "answered_exact": 5,
+      "answerable": 12,
+      "refused_exact": 2,
+      "absent": 2,
+      "pairs": {
+        "salle": true,
+        "jour_ar": false,
+        "jour_fr": false,
+        "places": false
+      },
+      "ended": 14,
+      "empty": 0,
+      "median_s": 0.6755154030001904,
+      "input_range": [
+        1331,
+        1343
+      ],
+      "answers": {
+        "ouverture": {
+          "actual": "La bibliothèque universitaire ouvre à 08h30.",
+          "expected": [
+            "8h30",
+            "08h30",
+            "08:30",
+            "8:30"
+          ],
+          "exact": false
+        },
+        "pluie": {
+          "actual": "97 mm",
+          "expected": [
+            "97 mm"
+          ],
+          "exact": true
+        },
+        "bus_fr": {
+          "actual": "Le bus part à 09 h 40.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40"
+          ],
+          "exact": false
+        },
+        "bus_ar": {
+          "actual": "الحافلة تنطلق إلى السوق في الساعة التاسعة والربع.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40",
+            "التاسعة وأربعين دقيقة صباحا",
+            "الساعة التاسعة وأربعين دقيقة صباحا"
+          ],
+          "exact": false
+        },
+        "salle_p4": {
+          "actual": "36",
+          "expected": [
+            "36"
+          ],
+          "exact": true
+        },
+        "jour_ar_p4": {
+          "actual": "الجمعة",
+          "expected": [
+            "الأحد",
+            "يوم الأحد"
+          ],
+          "exact": false
+        },
+        "jour_fr_p4": {
+          "actual": "L’atelier de photographie se tient le 1er septembre.",
+          "expected": [
+            "dimanche"
+          ],
+          "exact": false
+        },
+        "places_p4": {
+          "actual": "20",
+          "expected": [
+            "25"
+          ],
+          "exact": false
+        },
+        "absent_p4": {
+          "actual": "Insuffisant",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        },
+        "salle_p5": {
+          "actual": "82",
+          "expected": [
+            "82"
+          ],
+          "exact": true
+        },
+        "jour_ar_p5": {
+          "actual": "الخميس",
+          "expected": [
+            "الخميس",
+            "يوم الخميس"
+          ],
+          "exact": true
+        },
+        "jour_fr_p5": {
+          "actual": "L’atelier de photographie se déroule le vendredi.",
+          "expected": [
+            "jeudi"
+          ],
+          "exact": false
+        },
+        "places_p5": {
+          "actual": "48",
+          "expected": [
+            "48"
+          ],
+          "exact": true
+        },
+        "absent_p5": {
+          "actual": "Insuffisant",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        }
+      }
+    },
+    "original_transcript": {
+      "answered_exact": 4,
+      "answerable": 8,
+      "refused_exact": 2,
+      "absent": 2,
+      "pairs": {
+        "salle": true,
+        "jour_ar": false,
+        "jour_fr": false,
+        "places": true
+      },
+      "ended": 10,
+      "empty": 0,
+      "median_s": 0.06499243000007482,
+      "input_range": [
+        149,
+        161
+      ],
+      "answers": {
+        "salle_p4": {
+          "actual": "36",
+          "expected": [
+            "36"
+          ],
+          "exact": true
+        },
+        "jour_ar_p4": {
+          "actual": "الجمعة",
+          "expected": [
+            "الأحد",
+            "يوم الأحد"
+          ],
+          "exact": false
+        },
+        "jour_fr_p4": {
+          "actual": "L'atelier de photographie a lieu le lundi.",
+          "expected": [
+            "dimanche"
+          ],
+          "exact": false
+        },
+        "places_p4": {
+          "actual": "25",
+          "expected": [
+            "25"
+          ],
+          "exact": true
+        },
+        "absent_p4": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        },
+        "salle_p5": {
+          "actual": "82",
+          "expected": [
+            "82"
+          ],
+          "exact": true
+        },
+        "jour_ar_p5": {
+          "actual": "الجمعة",
+          "expected": [
+            "الخميس",
+            "يوم الخميس"
+          ],
+          "exact": false
+        },
+        "jour_fr_p5": {
+          "actual": "L'atelier de photographie a lieu le vendredi.",
+          "expected": [
+            "jeudi"
+          ],
+          "exact": false
+        },
+        "places_p5": {
+          "actual": "48",
+          "expected": [
+            "48"
+          ],
+          "exact": true
+        },
+        "absent_p5": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        }
+      }
+    },
+    "degraded_ocr": {
+      "answered_exact": 4,
+      "answerable": 12,
+      "refused_exact": 2,
+      "absent": 2,
+      "pairs": {
+        "salle": true,
+        "jour_ar": false,
+        "jour_fr": false,
+        "places": false
+      },
+      "ended": 14,
+      "empty": 0,
+      "median_s": 0.0649293474998558,
+      "input_range": [
+        146,
+        172
+      ],
+      "answers": {
+        "ouverture": {
+          "actual": "La bibliothèque universitaire ouvre à 08h30.",
+          "expected": [
+            "8h30",
+            "08h30",
+            "08:30",
+            "8:30"
+          ],
+          "exact": false
+        },
+        "pluie": {
+          "actual": "97 mm",
+          "expected": [
+            "97 mm"
+          ],
+          "exact": true
+        },
+        "bus_fr": {
+          "actual": "09 h 40",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40"
+          ],
+          "exact": true
+        },
+        "bus_ar": {
+          "actual": "الحافلة تنطلق إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40",
+            "التاسعة وأربعين دقيقة صباحا",
+            "الساعة التاسعة وأربعين دقيقة صباحا"
+          ],
+          "exact": false
+        },
+        "salle_p4": {
+          "actual": "36",
+          "expected": [
+            "36"
+          ],
+          "exact": true
+        },
+        "jour_ar_p4": {
+          "actual": "الجمعة",
+          "expected": [
+            "الأحد",
+            "يوم الأحد"
+          ],
+          "exact": false
+        },
+        "jour_fr_p4": {
+          "actual": "Lundi",
+          "expected": [
+            "dimanche"
+          ],
+          "exact": false
+        },
+        "places_p4": {
+          "actual": "36",
+          "expected": [
+            "25"
+          ],
+          "exact": false
+        },
+        "absent_p4": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        },
+        "salle_p5": {
+          "actual": "82",
+          "expected": [
+            "82"
+          ],
+          "exact": true
+        },
+        "jour_ar_p5": {
+          "actual": "الجمعة",
+          "expected": [
+            "الخميس",
+            "يوم الخميس"
+          ],
+          "exact": false
+        },
+        "jour_fr_p5": {
+          "actual": "Le 17 août",
+          "expected": [
+            "jeudi"
+          ],
+          "exact": false
+        },
+        "places_p5": {
+          "actual": "82",
+          "expected": [
+            "48"
+          ],
+          "exact": false
+        },
+        "absent_p5": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        }
+      }
+    },
+    "degraded_image": {
+      "answered_exact": 4,
+      "answerable": 12,
+      "refused_exact": 2,
+      "absent": 2,
+      "pairs": {
+        "salle": true,
+        "jour_ar": false,
+        "jour_fr": false,
+        "places": false
+      },
+      "ended": 14,
+      "empty": 0,
+      "median_s": 0.6752209094997852,
+      "input_range": [
+        1331,
+        1343
+      ],
+      "answers": {
+        "ouverture": {
+          "actual": "La bibliothèque universitaire ouvre à 08h30.",
+          "expected": [
+            "8h30",
+            "08h30",
+            "08:30",
+            "8:30"
+          ],
+          "exact": false
+        },
+        "pluie": {
+          "actual": "97 mm",
+          "expected": [
+            "97 mm"
+          ],
+          "exact": true
+        },
+        "bus_fr": {
+          "actual": "Le bus part à 09 h 40 pour le marché.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40"
+          ],
+          "exact": false
+        },
+        "bus_ar": {
+          "actual": "الحافلة تنطلق إلى السوق في الساعة التاسعة والرابعة.",
+          "expected": [
+            "09h40",
+            "9h40",
+            "09:40",
+            "9:40",
+            "التاسعة وأربعين دقيقة صباحا",
+            "الساعة التاسعة وأربعين دقيقة صباحا"
+          ],
+          "exact": false
+        },
+        "salle_p4": {
+          "actual": "36",
+          "expected": [
+            "36"
+          ],
+          "exact": true
+        },
+        "jour_ar_p4": {
+          "actual": "الجمعة",
+          "expected": [
+            "الأحد",
+            "يوم الأحد"
+          ],
+          "exact": false
+        },
+        "jour_fr_p4": {
+          "actual": "Lundi",
+          "expected": [
+            "dimanche"
+          ],
+          "exact": false
+        },
+        "places_p4": {
+          "actual": "20",
+          "expected": [
+            "25"
+          ],
+          "exact": false
+        },
+        "absent_p4": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        },
+        "salle_p5": {
+          "actual": "82",
+          "expected": [
+            "82"
+          ],
+          "exact": true
+        },
+        "jour_ar_p5": {
+          "actual": "الجمعة",
+          "expected": [
+            "الخميس",
+            "يوم الخميس"
+          ],
+          "exact": false
+        },
+        "jour_fr_p5": {
+          "actual": "L’atelier de photographie a lieu le vendredi.",
+          "expected": [
+            "jeudi"
+          ],
+          "exact": false
+        },
+        "places_p5": {
+          "actual": "48",
+          "expected": [
+            "48"
+          ],
+          "exact": true
+        },
+        "absent_p5": {
+          "actual": "INSUFFISANT",
+          "expected": [
+            "INSUFFISANT"
+          ],
+          "exact": true
+        }
+      }
+    }
+  }
+}

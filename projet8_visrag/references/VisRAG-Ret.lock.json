@@ -1,0 +1,102 @@
+{
+  "model": "openbmb/VisRAG-Ret",
+  "revision": "95ef596df871b606167cb7e4b7215caf1bfdf761",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "kind": "git-blob",
+      "hash": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+    },
+    {
+      "name": "README.md",
+      "size": 8152,
+      "kind": "git-blob",
+      "hash": "d29faa8798c651a15b6fc9bd7228e04f9cffac6f"
+    },
+    {
+      "name": "config.json",
+      "size": 1127,
+      "kind": "git-blob",
+      "hash": "e0740a0d0b1ebaa99f23f50667f9471c6c81cc3c"
+    },
+    {
+      "name": "configuration_minicpm.py",
+      "size": 10532,
+      "kind": "git-blob",
+      "hash": "2596b83d2713a0d0bc6cacd7d6dff17a2d2c50fe"
+    },
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "size": 4993235928,
+      "kind": "sha256",
+      "hash": "2f2f1f0b353cd125705111c0363dd45baa26a586972152b2d55858bb7e8e53a2"
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "size": 1876772888,
+      "kind": "sha256",
+      "hash": "85c5084077ee3ac7d0bae9bd746f78364ade0299b4fd074e245988e5e9b407f5"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 54568,
+      "kind": "git-blob",
+      "hash": "859a4404f3102a6736f3763782a3b03ad880763e"
+    },
+    {
+      "name": "modeling_minicpm.py",
+      "size": 71201,
+      "kind": "git-blob",
+      "hash": "38ceaf728936287ad7069d25714f152432bf68a0"
+    },
+    {
+      "name": "modeling_minicpmv.py",
+      "size": 21010,
+      "kind": "git-blob",
+      "hash": "f22bce8ad2374cf0a5a5f783f94542e55d510427"
+    },
+    {
+      "name": "modeling_visrag_ret.py",
+      "size": 4606,
+      "kind": "git-blob",
+      "hash": "6b03ac2e3d7869fdad315506b2684bb68aa81264"
+    },
+    {
+      "name": "resampler.py",
+      "size": 5614,
+      "kind": "git-blob",
+      "hash": "4dc35717d7afa4a053716fceb10def50325c1382"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 765,
+      "kind": "git-blob",
+      "hash": "d0621528043e1289c20282fddda9778b3ca1e8e8"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 6204808,
+      "kind": "git-blob",
+      "hash": "06d2a845df30fb35627afe08e3ab67fd4ed89487"
+    },
+    {
+      "name": "tokenizer.model",
+      "size": 1994817,
+      "kind": "sha256",
+      "hash": "b046f377b2f09a90623a46611bd5d23cb76ac89ca7804a372408f37aff7b96a0"
+    },
+    {
+      "name": "tokenizer.py",
+      "size": 983,
+      "kind": "git-blob",
+      "hash": "9589a07b98d163da67a74c39473e0abd7f28775e"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 3384,
+      "kind": "git-blob",
+      "hash": "e6eed35aff6b5043ceeef00451368165d20785a4"
+    }
+  ]
+}

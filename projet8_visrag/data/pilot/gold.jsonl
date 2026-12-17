@@ -1,0 +1,6 @@
+{"id":"q01","page":"p02","group":"natif-fr","type":"texte","unit":"campings","answers":["187","187 campings"],"zones":[[[753,1785,960,1820],"Les 187 campings"]]}
+{"id":"q02","page":"p03","group":"natif-fr","type":"tableau","unit":"%","answers":["71,1 %","71.1 %"],"zones":[[[120,474,220,504],"Hôtels"],[[120,505,332,541],"4 étoiles et plus"],[[859,180,1017,250],"Taux d’occupation"],[[889,504,977,542],"71,1"]]}
+{"id":"q03","page":"p04","group":"scan-fr","type":"mise en page","unit":"date","answers":["15 décembre 1897","15/12/1897","15-12-1897","15.12.1897"],"zones":[[[687,993,1035,1044],"Paris, le 15 décembre 1897."]]}
+{"id":"q04","page":"p06","group":"scan-fr","type":"tableau","unit":"divorces","answers":["6184","6184 divorces"],"zones":[[[686,1141,821,1165],"1893. . ."],[[971,1067,1071,1105],"Divorces."],[[979,1141,1060,1165],"6 184"]]}
+{"id":"q05","page":"p07","group":"natif-fr-ar","type":"mise en page","unit":"libellé arabe","answers":["القصرين"],"zones":[[[587,977,692,1017],"40 813"],[[1424,976,1540,1018],"القصرين"]]}
+{"id":"q06","page":"p09","group":"natif-fr-ar","type":"tableau","unit":"%","answers":["86,5 %","86.5 %"],"zones":[[[170,1528,272,1568],"Sport"],[[447,895,563,935],"Juin-2022"],[[441,986,575,1051],"Taux de réussite %"],[[499,1528,585,1569],"86.5"]]}

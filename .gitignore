@@ -1,0 +1,8 @@
+# Course handout and local tools
+/SupNum_M2_LLM_IA_Generative_Mini_Projets.docx
+.env
+.env.*
+.venv/
+.ruff_cache/
+*.pem
+*.key

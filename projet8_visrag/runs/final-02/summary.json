@@ -1,0 +1,1102 @@
+{
+  "methods": {
+    "A-text": {
+      "n": 30,
+      "r1": 18,
+      "r5": 28,
+      "r10": 28,
+      "exact": 11,
+      "supported": 7,
+      "tol5": 11,
+      "refusal": 2,
+      "capped": 0,
+      "errors": 0,
+      "mrr10": 0.7244444444444444,
+      "type": {
+        "mise en page": {
+          "n": 10,
+          "r1": 4,
+          "r5": 9,
+          "r10": 9,
+          "exact": 2,
+          "supported": 1,
+          "tol5": 2,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.5733333333333334
+        },
+        "tableau": {
+          "n": 10,
+          "r1": 6,
+          "r5": 9,
+          "r10": 9,
+          "exact": 4,
+          "supported": 2,
+          "tol5": 4,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.7166666666666667
+        },
+        "texte": {
+          "n": 10,
+          "r1": 8,
+          "r5": 10,
+          "r10": 10,
+          "exact": 5,
+          "supported": 4,
+          "tol5": 5,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.8833333333333334
+        }
+      },
+      "group": {
+        "natif-fr": {
+          "n": 10,
+          "r1": 7,
+          "r5": 10,
+          "r10": 10,
+          "exact": 7,
+          "supported": 4,
+          "tol5": 7,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.82
+        },
+        "natif-fr-ar": {
+          "n": 10,
+          "r1": 5,
+          "r5": 9,
+          "r10": 9,
+          "exact": 1,
+          "supported": 1,
+          "tol5": 1,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.62
+        },
+        "scan-fr": {
+          "n": 10,
+          "r1": 6,
+          "r5": 9,
+          "r10": 9,
+          "exact": 3,
+          "supported": 2,
+          "tol5": 3,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.7333333333333333
+        }
+      },
+      "wrong_page_exact": [
+        "q028",
+        "q029"
+      ],
+      "timing": {
+        "encode_s": {
+          "min": 0.0025042050001502503,
+          "p50": 0.0027427690001786686,
+          "p95": 0.00345034675210627,
+          "max": 0.003681660000438569
+        },
+        "search_s": {
+          "min": 3.9440998079953715e-05,
+          "p50": 4.147649997321423e-05,
+          "p95": 5.0719100363494364e-05,
+          "max": 7.78580033511389e-05
+        },
+        "prepare_s": {
+          "min": 0.00099915700047859,
+          "p50": 0.0026370704999862937,
+          "p95": 0.004026296700249077,
+          "max": 0.004045628000312718
+        },
+        "generate_s": {
+          "min": 0.07016483199913637,
+          "p50": 0.2396384539988503,
+          "p95": 0.42932330874864416,
+          "max": 0.4434393909978098
+        },
+        "total_s": {
+          "min": 0.07386301500082482,
+          "p50": 0.24534564850182505,
+          "p95": 0.4351488750995486,
+          "max": 0.4498147849953966
+        },
+        "input_tokens": {
+          "min": 154.0,
+          "p50": 1561.0,
+          "p95": 2653.2,
+          "max": 2737.0
+        },
+        "visual_tokens": {
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "output_tokens": {
+          "min": 3.0,
+          "p50": 5.0,
+          "p95": 15.649999999999991,
+          "max": 20.0
+        }
+      }
+    },
+    "A-vis": {
+      "n": 30,
+      "r1": 14,
+      "r5": 26,
+      "r10": 29,
+      "exact": 3,
+      "supported": 3,
+      "tol5": 3,
+      "refusal": 0,
+      "capped": 0,
+      "errors": 0,
+      "mrr10": 0.6305555555555556,
+      "type": {
+        "mise en page": {
+          "n": 10,
+          "r1": 2,
+          "r5": 8,
+          "r10": 10,
+          "exact": 0,
+          "supported": 0,
+          "tol5": 0,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.4458333333333333
+        },
+        "tableau": {
+          "n": 10,
+          "r1": 5,
+          "r5": 8,
+          "r10": 9,
+          "exact": 2,
+          "supported": 2,
+          "tol5": 2,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.6625
+        },
+        "texte": {
+          "n": 10,
+          "r1": 7,
+          "r5": 10,
+          "r10": 10,
+          "exact": 1,
+          "supported": 1,
+          "tol5": 1,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.7833333333333333
+        }
+      },
+      "group": {
+        "natif-fr": {
+          "n": 10,
+          "r1": 5,
+          "r5": 7,
+          "r10": 9,
+          "exact": 1,
+          "supported": 1,
+          "tol5": 1,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.6041666666666667
+        },
+        "natif-fr-ar": {
+          "n": 10,
+          "r1": 3,
+          "r5": 10,
+          "r10": 10,
+          "exact": 0,
+          "supported": 0,
+          "tol5": 0,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.5666666666666667
+        },
+        "scan-fr": {
+          "n": 10,
+          "r1": 6,
+          "r5": 9,
+          "r10": 10,
+          "exact": 2,
+          "supported": 2,
+          "tol5": 2,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.7208333333333333
+        }
+      },
+      "wrong_page_exact": [],
+      "timing": {
+        "encode_s": {
+          "min": 0.038361779999831924,
+          "p50": 0.04485440899952664,
+          "p95": 0.05535446495068752,
+          "max": 0.05950871200184338
+        },
+        "search_s": {
+          "min": 5.203899854677729e-05,
+          "p50": 6.300400127656758e-05,
+          "p95": 9.524985107418611e-05,
+          "max": 0.00010445000225445256
+        },
+        "prepare_s": {
+          "min": 0.033615137999731814,
+          "p50": 0.04089702850069443,
+          "p95": 0.05260287189885274,
+          "max": 0.05737697600125102
+        },
+        "generate_s": {
+          "min": 0.6699612779993913,
+          "p50": 0.7187191294997319,
+          "p95": 1.1533998805976804,
+          "max": 1.2541711570011103
+        },
+        "total_s": {
+          "min": 0.7455651110030885,
+          "p50": 0.8067633814989676,
+          "p95": 1.24067583380056,
+          "max": 1.335964056001103
+        },
+        "input_tokens": {
+          "min": 1330.0,
+          "p50": 1361.0,
+          "p95": 1394.05,
+          "max": 1409.0
+        },
+        "visual_tokens": {
+          "min": 1232.0,
+          "p50": 1260.0,
+          "p95": 1260.0,
+          "max": 1260.0
+        },
+        "output_tokens": {
+          "min": 2.0,
+          "p50": 6.5,
+          "p95": 37.84999999999998,
+          "max": 47.0
+        }
+      }
+    },
+    "B-text": {
+      "n": 30,
+      "r1": 14,
+      "r5": 28,
+      "r10": 29,
+      "exact": 8,
+      "supported": 5,
+      "tol5": 9,
+      "refusal": 1,
+      "capped": 1,
+      "errors": 0,
+      "mrr10": 0.6708333333333333,
+      "type": {
+        "mise en page": {
+          "n": 10,
+          "r1": 3,
+          "r5": 9,
+          "r10": 9,
+          "exact": 1,
+          "supported": 0,
+          "tol5": 1,
+          "refusal": 1,
+          "capped": 1,
+          "errors": 0,
+          "mrr10": 0.5333333333333333
+        },
+        "tableau": {
+          "n": 10,
+          "r1": 4,
+          "r5": 9,
+          "r10": 10,
+          "exact": 2,
+          "supported": 1,
+          "tol5": 3,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.6291666666666667
+        },
+        "texte": {
+          "n": 10,
+          "r1": 7,
+          "r5": 10,
+          "r10": 10,
+          "exact": 5,
+          "supported": 4,
+          "tol5": 5,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.85
+        }
+      },
+      "group": {
+        "natif-fr": {
+          "n": 10,
+          "r1": 6,
+          "r5": 10,
+          "r10": 10,
+          "exact": 6,
+          "supported": 3,
+          "tol5": 7,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.775
+        },
+        "natif-fr-ar": {
+          "n": 10,
+          "r1": 3,
+          "r5": 9,
+          "r10": 9,
+          "exact": 0,
+          "supported": 0,
+          "tol5": 0,
+          "refusal": 0,
+          "capped": 1,
+          "errors": 0,
+          "mrr10": 0.55
+        },
+        "scan-fr": {
+          "n": 10,
+          "r1": 5,
+          "r5": 9,
+          "r10": 10,
+          "exact": 2,
+          "supported": 2,
+          "tol5": 2,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.6875
+        }
+      },
+      "wrong_page_exact": [
+        "q028",
+        "q029"
+      ],
+      "timing": {
+        "encode_s": {
+          "min": 0.0025090650015044957,
+          "p50": 0.002714539501539548,
+          "p95": 0.003619704350603569,
+          "max": 0.003811571001278935
+        },
+        "search_s": {
+          "min": 4.248899858794175e-05,
+          "p50": 4.961199920217041e-05,
+          "p95": 5.773680059064644e-05,
+          "max": 6.985499931033701e-05
+        },
+        "prepare_s": {
+          "min": 0.0012866360011685174,
+          "p50": 0.0026366314978076844,
+          "p95": 0.004095940599108871,
+          "max": 0.004417144999024458
+        },
+        "generate_s": {
+          "min": 0.06963730599818518,
+          "p50": 0.2618017504992167,
+          "p95": 0.7400900881502818,
+          "max": 0.9800003739983367
+        },
+        "total_s": {
+          "min": 0.07395766099944012,
+          "p50": 0.26792449399908946,
+          "p95": 0.7461223242009506,
+          "max": 0.9870641239976976
+        },
+        "input_tokens": {
+          "min": 178.0,
+          "p50": 1471.5,
+          "p95": 2668.2499999999995,
+          "max": 2964.0
+        },
+        "visual_tokens": {
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "output_tokens": {
+          "min": 4.0,
+          "p50": 6.5,
+          "p95": 39.34999999999995,
+          "max": 48.0
+        }
+      }
+    },
+    "B-vis": {
+      "n": 30,
+      "r1": 14,
+      "r5": 25,
+      "r10": 29,
+      "exact": 4,
+      "supported": 3,
+      "tol5": 4,
+      "refusal": 1,
+      "capped": 0,
+      "errors": 0,
+      "mrr10": 0.6205555555555555,
+      "type": {
+        "mise en page": {
+          "n": 10,
+          "r1": 2,
+          "r5": 8,
+          "r10": 10,
+          "exact": 1,
+          "supported": 0,
+          "tol5": 1,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.42000000000000004
+        },
+        "tableau": {
+          "n": 10,
+          "r1": 5,
+          "r5": 8,
+          "r10": 9,
+          "exact": 2,
+          "supported": 2,
+          "tol5": 2,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.6666666666666667
+        },
+        "texte": {
+          "n": 10,
+          "r1": 7,
+          "r5": 9,
+          "r10": 10,
+          "exact": 1,
+          "supported": 1,
+          "tol5": 1,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.775
+        }
+      },
+      "group": {
+        "natif-fr": {
+          "n": 10,
+          "r1": 5,
+          "r5": 6,
+          "r10": 9,
+          "exact": 2,
+          "supported": 1,
+          "tol5": 2,
+          "refusal": 1,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.5791666666666667
+        },
+        "natif-fr-ar": {
+          "n": 10,
+          "r1": 3,
+          "r5": 10,
+          "r10": 10,
+          "exact": 0,
+          "supported": 0,
+          "tol5": 0,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.5616666666666666
+        },
+        "scan-fr": {
+          "n": 10,
+          "r1": 6,
+          "r5": 9,
+          "r10": 10,
+          "exact": 2,
+          "supported": 2,
+          "tol5": 2,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": 0.7208333333333333
+        }
+      },
+      "wrong_page_exact": [
+        "q029"
+      ],
+      "timing": {
+        "encode_s": {
+          "min": 0.03787674100021832,
+          "p50": 0.045392560999971465,
+          "p95": 0.053915964000771026,
+          "max": 0.05889300600028946
+        },
+        "search_s": {
+          "min": 5.6558001233497635e-05,
+          "p50": 6.78824999340577e-05,
+          "p95": 9.188719941448653e-05,
+          "max": 9.782399865798652e-05
+        },
+        "prepare_s": {
+          "min": 0.045348368999839295,
+          "p50": 0.05785234399991168,
+          "p95": 0.07506699414880132,
+          "max": 0.07613824000145542
+        },
+        "generate_s": {
+          "min": 0.6521340039980714,
+          "p50": 0.7058807399989746,
+          "p95": 1.1286387856513094,
+          "max": 1.2683251650014427
+        },
+        "total_s": {
+          "min": 0.7435960459988564,
+          "p50": 0.8094018879983196,
+          "p95": 1.2395156111533645,
+          "max": 1.363806122000824
+        },
+        "input_tokens": {
+          "min": 1330.0,
+          "p50": 1361.0,
+          "p95": 1394.05,
+          "max": 1409.0
+        },
+        "visual_tokens": {
+          "min": 1232.0,
+          "p50": 1260.0,
+          "p95": 1260.0,
+          "max": 1260.0
+        },
+        "output_tokens": {
+          "min": 2.0,
+          "p50": 6.0,
+          "p95": 35.99999999999994,
+          "max": 47.0
+        }
+      }
+    },
+    "C-text": {
+      "n": 30,
+      "exact": 10,
+      "supported": 8,
+      "tol5": 10,
+      "refusal": 0,
+      "capped": 1,
+      "errors": 0,
+      "mrr10": null,
+      "type": {
+        "mise en page": {
+          "n": 10,
+          "exact": 1,
+          "supported": 1,
+          "tol5": 1,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "tableau": {
+          "n": 10,
+          "exact": 4,
+          "supported": 2,
+          "tol5": 4,
+          "refusal": 0,
+          "capped": 1,
+          "errors": 0,
+          "mrr10": null
+        },
+        "texte": {
+          "n": 10,
+          "exact": 5,
+          "supported": 5,
+          "tol5": 5,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        }
+      },
+      "group": {
+        "natif-fr": {
+          "n": 10,
+          "exact": 6,
+          "supported": 5,
+          "tol5": 6,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "natif-fr-ar": {
+          "n": 10,
+          "exact": 1,
+          "supported": 1,
+          "tol5": 1,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "scan-fr": {
+          "n": 10,
+          "exact": 3,
+          "supported": 2,
+          "tol5": 3,
+          "refusal": 0,
+          "capped": 1,
+          "errors": 0,
+          "mrr10": null
+        }
+      },
+      "timing": {
+        "prepare_s": {
+          "min": 0.0010648060015228111,
+          "p50": 0.002701687501030392,
+          "p95": 0.003785309351042087,
+          "max": 0.004551555997750256
+        },
+        "generate_s": {
+          "min": 0.06907220799985225,
+          "p50": 0.2419291330006672,
+          "p95": 0.4966360565014834,
+          "max": 0.8147302819998004
+        },
+        "total_s": {
+          "min": 0.07013701400137506,
+          "p50": 0.24477022549945104,
+          "p95": 0.5004313960502255,
+          "max": 0.8175879760019598
+        },
+        "input_tokens": {
+          "min": 154.0,
+          "p50": 1570.5,
+          "p95": 2536.2999999999997,
+          "max": 2737.0
+        },
+        "visual_tokens": {
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "output_tokens": {
+          "min": 3.0,
+          "p50": 5.0,
+          "p95": 20.84999999999998,
+          "max": 48.0
+        }
+      }
+    },
+    "C-vis": {
+      "n": 30,
+      "exact": 6,
+      "supported": 6,
+      "tol5": 6,
+      "refusal": 0,
+      "capped": 0,
+      "errors": 0,
+      "mrr10": null,
+      "type": {
+        "mise en page": {
+          "n": 10,
+          "exact": 0,
+          "supported": 0,
+          "tol5": 0,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "tableau": {
+          "n": 10,
+          "exact": 4,
+          "supported": 4,
+          "tol5": 4,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "texte": {
+          "n": 10,
+          "exact": 2,
+          "supported": 2,
+          "tol5": 2,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        }
+      },
+      "group": {
+        "natif-fr": {
+          "n": 10,
+          "exact": 3,
+          "supported": 3,
+          "tol5": 3,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "natif-fr-ar": {
+          "n": 10,
+          "exact": 0,
+          "supported": 0,
+          "tol5": 0,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        },
+        "scan-fr": {
+          "n": 10,
+          "exact": 3,
+          "supported": 3,
+          "tol5": 3,
+          "refusal": 0,
+          "capped": 0,
+          "errors": 0,
+          "mrr10": null
+        }
+      },
+      "timing": {
+        "prepare_s": {
+          "min": 0.033036176002497086,
+          "p50": 0.043016506500862306,
+          "p95": 0.054140643802384134,
+          "max": 0.058282072001020424
+        },
+        "generate_s": {
+          "min": 0.6658508369982883,
+          "p50": 0.7089889744984248,
+          "p95": 1.0196655639005257,
+          "max": 1.1977383099983854
+        },
+        "total_s": {
+          "min": 0.7040584690003016,
+          "p50": 0.7530076754992479,
+          "p95": 1.059786074049407,
+          "max": 1.2476984839995566
+        },
+        "input_tokens": {
+          "min": 1333.0,
+          "p50": 1363.5,
+          "p95": 1394.05,
+          "max": 1409.0
+        },
+        "visual_tokens": {
+          "min": 1232.0,
+          "p50": 1260.0,
+          "p95": 1260.0,
+          "max": 1260.0
+        },
+        "output_tokens": {
+          "min": 2.0,
+          "p50": 6.0,
+          "p95": 29.19999999999999,
+          "max": 41.0
+        }
+      }
+    }
+  },
+  "vis_minus_text": {
+    "A": {
+      "exact": {
+        "both": 1,
+        "first_only": 10,
+        "second_only": 2,
+        "neither": 17,
+        "delta_pp": -26.666666666666668,
+        "ci95": [
+          -46.666666666666664,
+          -6.666666666666667
+        ]
+      },
+      "r1": {
+        "both": 11,
+        "first_only": 7,
+        "second_only": 3,
+        "neither": 9,
+        "delta_pp": -13.333333333333334
+      },
+      "r5": {
+        "both": 24,
+        "first_only": 4,
+        "second_only": 2,
+        "neither": 0,
+        "delta_pp": -6.666666666666667
+      },
+      "supported": {
+        "both": 0,
+        "first_only": 7,
+        "second_only": 3,
+        "neither": 20,
+        "delta_pp": -13.333333333333334
+      },
+      "shared_top1": {
+        "n": 11,
+        "text": 4,
+        "vis": 1
+      }
+    },
+    "B": {
+      "exact": {
+        "both": 2,
+        "first_only": 6,
+        "second_only": 2,
+        "neither": 20,
+        "delta_pp": -13.333333333333334,
+        "ci95": [
+          -30.0,
+          3.3333333333333335
+        ]
+      },
+      "r1": {
+        "both": 8,
+        "first_only": 6,
+        "second_only": 6,
+        "neither": 10,
+        "delta_pp": 0.0
+      },
+      "r5": {
+        "both": 23,
+        "first_only": 5,
+        "second_only": 2,
+        "neither": 0,
+        "delta_pp": -10.0
+      },
+      "supported": {
+        "both": 1,
+        "first_only": 4,
+        "second_only": 2,
+        "neither": 23,
+        "delta_pp": -6.666666666666667
+      },
+      "shared_top1": {
+        "n": 8,
+        "text": 3,
+        "vis": 1
+      }
+    },
+    "C": {
+      "exact": {
+        "both": 3,
+        "first_only": 7,
+        "second_only": 3,
+        "neither": 17,
+        "delta_pp": -13.333333333333334,
+        "ci95": [
+          -33.333333333333336,
+          3.3333333333333335
+        ]
+      },
+      "supported": {
+        "both": 2,
+        "first_only": 6,
+        "second_only": 4,
+        "neither": 18,
+        "delta_pp": -6.666666666666667
+      }
+    }
+  },
+  "B_minus_A": {
+    "text": {
+      "r1": {
+        "both": 13,
+        "first_only": 5,
+        "second_only": 1,
+        "neither": 11,
+        "delta_pp": -13.333333333333334
+      },
+      "r5": {
+        "both": 27,
+        "first_only": 1,
+        "second_only": 1,
+        "neither": 1,
+        "delta_pp": 0.0
+      },
+      "exact": {
+        "both": 8,
+        "first_only": 3,
+        "second_only": 0,
+        "neither": 19,
+        "delta_pp": -10.0
+      },
+      "supported": {
+        "both": 5,
+        "first_only": 2,
+        "second_only": 0,
+        "neither": 23,
+        "delta_pp": -6.666666666666667
+      },
+      "missed_fixed_by_C": [],
+      "same_context_different_output": []
+    },
+    "vis": {
+      "r1": {
+        "both": 14,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 16,
+        "delta_pp": 0.0
+      },
+      "r5": {
+        "both": 25,
+        "first_only": 1,
+        "second_only": 0,
+        "neither": 4,
+        "delta_pp": -3.3333333333333335
+      },
+      "exact": {
+        "both": 2,
+        "first_only": 1,
+        "second_only": 2,
+        "neither": 25,
+        "delta_pp": 3.3333333333333335
+      },
+      "supported": {
+        "both": 2,
+        "first_only": 1,
+        "second_only": 1,
+        "neither": 26,
+        "delta_pp": 0.0
+      },
+      "missed_fixed_by_C": [
+        "q019",
+        "q020",
+        "q026"
+      ],
+      "same_context_different_output": []
+    }
+  },
+  "index": {
+    "original-text": {
+      "load_verify": {
+        "wall_s": 2.5080019339984574,
+        "rss_mib": 1289.7265625,
+        "allocated_mib": 448.8212890625,
+        "reserved_mib": 470.0
+      },
+      "index": {
+        "wall_s": 1.1312437980013783,
+        "rss_mib": 1879.42578125,
+        "allocated_mib": 465.2373046875,
+        "reserved_mib": 474.0
+      },
+      "search": {
+        "wall_s": 0.08708956199916429,
+        "rss_mib": 1879.63671875,
+        "allocated_mib": 459.22119140625,
+        "reserved_mib": 474.0
+      },
+      "vectors": 134,
+      "bytes": 205952,
+      "encode": 1.13027620000139,
+      "write": 0.0008336489991052076,
+      "ocr": 126.16719084298529,
+      "total": 127.29830069198579,
+      "aux_bytes": 1533297
+    },
+    "degraded-text": {
+      "load_verify": {
+        "wall_s": 2.5080019339984574,
+        "rss_mib": 1289.7265625,
+        "allocated_mib": 448.8212890625,
+        "reserved_mib": 470.0
+      },
+      "index": {
+        "wall_s": 1.06146334100049,
+        "rss_mib": 1879.74609375,
+        "allocated_mib": 465.2373046875,
+        "reserved_mib": 474.0
+      },
+      "search": {
+        "wall_s": 0.08733810099874972,
+        "rss_mib": 1879.75390625,
+        "allocated_mib": 459.22119140625,
+        "reserved_mib": 474.0
+      },
+      "vectors": 130,
+      "bytes": 199808,
+      "encode": 1.0604495709994808,
+      "write": 0.0008633580000605434,
+      "ocr": 137.55244594499527,
+      "total": 138.6137588739948,
+      "aux_bytes": 1458780
+    },
+    "original-vis": {
+      "load_verify": {
+        "wall_s": 5.660559703002946,
+        "rss_mib": 5726.71875,
+        "allocated_mib": 6092.302734375,
+        "reserved_mib": 6102.0
+      },
+      "index": {
+        "wall_s": 28.528446157997678,
+        "rss_mib": 3544.8828125,
+        "allocated_mib": 6408.56201171875,
+        "reserved_mib": 6432.0
+      },
+      "search": {
+        "wall_s": 1.334199246000935,
+        "rss_mib": 3545.125,
+        "allocated_mib": 6148.734375,
+        "reserved_mib": 6472.0
+      },
+      "vectors": 45,
+      "bytes": 414848,
+      "encode": 28.52714602199194,
+      "write": 0.00023810800121282227,
+      "ocr": 0,
+      "total": 28.527384129993152,
+      "aux_bytes": 0
+    },
+    "degraded-vis": {
+      "load_verify": {
+        "wall_s": 5.660559703002946,
+        "rss_mib": 5726.71875,
+        "allocated_mib": 6092.302734375,
+        "reserved_mib": 6102.0
+      },
+      "index": {
+        "wall_s": 29.25748728200051,
+        "rss_mib": 3556.76953125,
+        "allocated_mib": 6408.56201171875,
+        "reserved_mib": 6472.0
+      },
+      "search": {
+        "wall_s": 1.3240915829992446,
+        "rss_mib": 3556.75,
+        "allocated_mib": 6148.734375,
+        "reserved_mib": 6472.0
+      },
+      "vectors": 45,
+      "bytes": 414848,
+      "encode": 29.256203544027812,
+      "write": 0.0002623510008561425,
+      "ocr": 0,
+      "total": 29.25646589502867,
+      "aux_bytes": 0
+    }
+  },
+  "support_review": true,
+  "campaign_s": 471.2666292190552
+}

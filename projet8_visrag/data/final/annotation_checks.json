@@ -1,0 +1,353 @@
+{
+  "comparisons": 1350,
+  "non_targets": 1320,
+  "items": {
+    "q001": {
+      "source": "S5-6",
+      "target": "p027",
+      "competitor": "p020",
+      "cues": "Nice 1911",
+      "text_hits": [
+        "p027"
+      ]
+    },
+    "q002": {
+      "source": "S3-4",
+      "target": "p023",
+      "competitor": "p032",
+      "cues": "1896 1901 étranger",
+      "text_hits": [
+        "p023",
+        "p032"
+      ]
+    },
+    "q003": {
+      "source": "S1-2",
+      "target": "p044",
+      "competitor": "p023",
+      "cues": "décret 1881",
+      "text_hits": [
+        "p044"
+      ]
+    },
+    "q004": {
+      "source": "B4-63",
+      "target": "p010",
+      "competitor": "p024",
+      "cues": "logements Ariana",
+      "text_hits": [
+        "p010",
+        "p011",
+        "p024"
+      ]
+    },
+    "q005": {
+      "source": "B2-40",
+      "target": "p034",
+      "competitor": "p005",
+      "cues": "Ariana sexe âge",
+      "text_hits": [
+        "p004",
+        "p005",
+        "p025",
+        "p034"
+      ]
+    },
+    "q006": {
+      "source": "F4-1",
+      "target": "p006",
+      "competitor": "p043",
+      "cues": "communes région 2016 2022",
+      "text_hits": [
+        "p002",
+        "p003",
+        "p006",
+        "p007",
+        "p009",
+        "p028",
+        "p035"
+      ]
+    },
+    "q007": {
+      "source": "F3-2",
+      "target": "p007",
+      "competitor": "p035",
+      "cues": "Orne 2016 2022",
+      "text_hits": [
+        "p007",
+        "p009",
+        "p035"
+      ]
+    },
+    "q008": {
+      "source": "S2-8",
+      "target": "p001",
+      "competitor": "p042",
+      "cues": "communes 1876 1881",
+      "text_hits": [
+        "p001",
+        "p044"
+      ]
+    },
+    "q009": {
+      "source": "S1-6",
+      "target": "p020",
+      "competitor": "p027",
+      "cues": "Nice 1881",
+      "text_hits": [
+        "p020",
+        "p040"
+      ]
+    },
+    "q010": {
+      "source": "S3-5",
+      "target": "p021",
+      "competitor": "p014",
+      "cues": "États européens",
+      "text_hits": [
+        "p021",
+        "p023"
+      ]
+    },
+    "q011": {
+      "source": "F5-3",
+      "target": "p038",
+      "competitor": "p003",
+      "cues": "intercommunalité évolution",
+      "text_hits": [
+        "p003",
+        "p038"
+      ]
+    },
+    "q012": {
+      "source": "B3-42",
+      "target": "p029",
+      "competitor": "p033",
+      "cues": "migrants 2009 2014",
+      "text_hits": [
+        "p013",
+        "p029",
+        "p033"
+      ]
+    },
+    "q013": {
+      "source": "B5-137",
+      "target": "p022",
+      "competitor": "p019",
+      "cues": "active Ariana",
+      "text_hits": [
+        "p019",
+        "p022",
+        "p037"
+      ]
+    },
+    "q014": {
+      "source": "B1-53",
+      "target": "p025",
+      "competitor": "p045",
+      "cues": "population sexe âge",
+      "text_hits": [
+        "p005",
+        "p025",
+        "p034"
+      ]
+    },
+    "q015": {
+      "source": "S4-4",
+      "target": "p014",
+      "competitor": "p039",
+      "cues": "Ain 1906",
+      "text_hits": [
+        "p014",
+        "p039"
+      ]
+    },
+    "q016": {
+      "source": "B4-65",
+      "target": "p011",
+      "competitor": "p024",
+      "cues": "logements Ariana",
+      "text_hits": [
+        "p010",
+        "p011",
+        "p024"
+      ]
+    },
+    "q017": {
+      "source": "F1-4",
+      "target": "p002",
+      "competitor": "p015",
+      "cues": "Calais peuplées",
+      "text_hits": [
+        "p002",
+        "p015",
+        "p018"
+      ]
+    },
+    "q018": {
+      "source": "S2-11",
+      "target": "p031",
+      "competitor": "p042",
+      "cues": "communes 100 habitants",
+      "text_hits": [
+        "p001",
+        "p009",
+        "p015",
+        "p027",
+        "p031",
+        "p038",
+        "p042"
+      ]
+    },
+    "q019": {
+      "source": "S5-4",
+      "target": "p039",
+      "competitor": "p014",
+      "cues": "Ain 1906",
+      "text_hits": [
+        "p014",
+        "p039"
+      ]
+    },
+    "q020": {
+      "source": "F2-1",
+      "target": "p018",
+      "competitor": "p008",
+      "cues": "Aisne département",
+      "text_hits": [
+        "p001",
+        "p002",
+        "p008",
+        "p015",
+        "p016",
+        "p018",
+        "p026",
+        "p030",
+        "p035",
+        "p039",
+        "p042"
+      ]
+    },
+    "q021": {
+      "source": "S4-7",
+      "target": "p040",
+      "competitor": "p027",
+      "cues": "Havre 1906",
+      "text_hits": [
+        "p027",
+        "p030",
+        "p040"
+      ]
+    },
+    "q022": {
+      "source": "B5-136",
+      "target": "p037",
+      "competitor": "p022",
+      "cues": "activité chômage",
+      "text_hits": [
+        "p019",
+        "p022",
+        "p037"
+      ]
+    },
+    "q023": {
+      "source": "F3-1",
+      "target": "p009",
+      "competitor": "p006",
+      "cues": "Normandie rang",
+      "text_hits": [
+        "p007",
+        "p009",
+        "p035"
+      ]
+    },
+    "q024": {
+      "source": "B3-33",
+      "target": "p013",
+      "competitor": "p033",
+      "cues": "migrants 2009 2014",
+      "text_hits": [
+        "p013",
+        "p029",
+        "p033"
+      ]
+    },
+    "q025": {
+      "source": "F4-2",
+      "target": "p028",
+      "competitor": "p036",
+      "cues": "Vendée population",
+      "text_hits": [
+        "p003",
+        "p006",
+        "p014",
+        "p028",
+        "p036",
+        "p038",
+        "p043"
+      ]
+    },
+    "q026": {
+      "source": "F5-1",
+      "target": "p043",
+      "competitor": "p006",
+      "cues": "communes région 2017 2023",
+      "text_hits": [
+        "p015",
+        "p016",
+        "p036",
+        "p038",
+        "p043"
+      ]
+    },
+    "q027": {
+      "source": "B2-42",
+      "target": "p004",
+      "competitor": "p005",
+      "cues": "gouvernorat âge sexe",
+      "text_hits": [
+        "p004",
+        "p005",
+        "p013",
+        "p025",
+        "p033",
+        "p034"
+      ]
+    },
+    "q028": {
+      "source": "F1-1",
+      "target": "p041",
+      "competitor": "p018",
+      "cues": "Hauts France métropolitaine",
+      "text_hits": [
+        "p008",
+        "p016",
+        "p018",
+        "p041"
+      ]
+    },
+    "q029": {
+      "source": "F2-3",
+      "target": "p015",
+      "competitor": "p002",
+      "cues": "Lille peuplées",
+      "text_hits": [
+        "p002",
+        "p015"
+      ]
+    },
+    "q030": {
+      "source": "B1-44",
+      "target": "p012",
+      "competitor": "p010",
+      "cues": "Ariana 2004",
+      "text_hits": [
+        "p010",
+        "p011",
+        "p012",
+        "p024",
+        "p034"
+      ]
+    }
+  }
+}

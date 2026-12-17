@@ -1,0 +1,102 @@
+{
+  "q020-vis-original": {
+    "ok": true,
+    "reason": "La ligne Aisne et la colonne du 1er janvier 2023 se croisent à 523 342."
+  },
+  "q017-text-degraded": {
+    "ok": false,
+    "reason": "Les colonnes ne sont plus nommées. Deux valeurs restent possibles pour Calais, 67585 et 74978. La source mentionne deux années sans les rattacher aux colonnes."
+  },
+  "q009-vis-original": {
+    "ok": true,
+    "reason": "Les deux millésimes sont visibles. Nice est alignée sur 66,279 en 1881."
+  },
+  "q025-text-original": {
+    "ok": true,
+    "reason": "Le libellé Vendée et la suite 2011, 2016, 2022 conservent le lien avec le premier effectif 641 657."
+  },
+  "q025-text-degraded": {
+    "ok": true,
+    "reason": "Les espaces entre milliers disparaissent mais Vendée et le premier millésime 2011 restent alignés avec 641657."
+  },
+  "q008-text-degraded": {
+    "ok": true,
+    "reason": "La hausse de 418 précède immédiatement la période 1876–1881."
+  },
+  "q006-vis-degraded": {
+    "ok": true,
+    "reason": "La phrase distingue 53 % pour 2016–2022 et 62 % pour la période précédente."
+  },
+  "q015-vis-degraded": {
+    "ok": true,
+    "reason": "Le titre porte les années 1906 et 1901. La première ligne Ain indique 4 560 dans la colonne de droite."
+  },
+  "q020-text-original": {
+    "ok": false,
+    "reason": "La valeur 523 342 suit Aisne mais le libellé OCR de la colonne indique 2022. Le titre 2017–2023 ne suffit pas à corriger cette contradiction."
+  },
+  "q026-text-original": {
+    "ok": true,
+    "reason": "La phrase sur la période 2017–2023 donne 56 % des communes."
+  },
+  "q015-vis-original": {
+    "ok": true,
+    "reason": "Titre 1906 et 1901, première ligne Ain, colonne En moins et cellule 4 560 lisibles."
+  },
+  "q022-text-original": {
+    "ok": true,
+    "reason": "Le titre Ensemble milieux et la ligne de chômage 13,1 / 18,2 / 10,4 suivie du nom بن عروس sont présents malgré une sous-colonne abîmée."
+  },
+  "q002-text-degraded": {
+    "ok": true,
+    "reason": "Le passage conditionnel sur les deux recensements donne 224 564 personnes venues de l’étranger."
+  },
+  "q019-vis-original": {
+    "ok": true,
+    "reason": "Le titre 1911 et 1906, la ligne Ain et la cellule 3.374 sous En moins sont lisibles."
+  },
+  "q026-vis-original": {
+    "ok": true,
+    "reason": "2017 et 2023 apparaissent au début du passage qui donne 56 % des communes."
+  },
+  "q017-text-original": {
+    "ok": true,
+    "reason": "La ligne Calais conserve ses deux effectifs et le bandeau indique Population 2022 avant Population 2016."
+  },
+  "q002-text-original": {
+    "ok": true,
+    "reason": "Le texte distingue les 224 564 personnes sous hypothèse de l’excédent de 220 049."
+  },
+  "q028-text-original": {
+    "ok": true,
+    "reason": "2022 et 9,1 % de la population métropolitaine sont lisibles dans la même phrase."
+  },
+  "q006-text-original": {
+    "ok": true,
+    "reason": "La hausse de 2016–2022 concerne 53 % des communes, avec 62 % sur la période précédente."
+  },
+  "q028-vis-original": {
+    "ok": true,
+    "reason": "Le début de la phrase indique 2022 et la fin donne 9,1 % de la population métropolitaine."
+  },
+  "q008-text-original": {
+    "ok": true,
+    "reason": "418 est suivi des années 1876 et 1881 avant la seconde variation."
+  },
+  "q009-vis-degraded": {
+    "ok": true,
+    "reason": "La première colonne de Nice est lisible sous en 1881. Le nombre est 66,279."
+  },
+  "q001-text-original": {
+    "ok": false,
+    "reason": "Nice et 39.215 sont présents, mais sous Étrangers le millésime OCR est 1811. La phrase introductive cite 1911 et la présentation du tableau se termine par 1941. La date cible est incertaine."
+  },
+  "q006-text-degraded": {
+    "ok": true,
+    "reason": "Les deux périodes restent distinctes dans le texte. La dynamique positive vaut 53 % pour 2016–2022."
+  },
+  "q026-text-degraded": {
+    "ok": true,
+    "reason": "Le passage commençant par Entre 2017 et 2023 conserve la proportion 56 % des communes."
+  }
+}

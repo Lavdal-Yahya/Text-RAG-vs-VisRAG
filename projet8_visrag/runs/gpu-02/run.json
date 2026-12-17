@@ -1,0 +1,151 @@
+{
+  "start_utc": "2026-12-16T16:45:57.464968+00:00",
+  "device": "cuda",
+  "git": "56f9785bf8385bce0c220f19ba7c82ddddc89ba0",
+  "revision": "95ef596df871b606167cb7e4b7215caf1bfdf761",
+  "technical_pass": true,
+  "fixture": "Synthetic diagnostic, not experimental data",
+  "code_sha256": {
+    "assets.py": "fd1ed92cf288f34a9892c0fdebb6070cf63d9dd0017938afa4049df7897664e0",
+    "check_run.py": "0e228f0f56f3a4d36ab0123613c35d54b393564456c7cfb55a6fa77b017f781b",
+    "feasibility.py": "f0b6d5f57685f46e48c850a92afbf5b7812389ab69ec45f4c74b095d0560d2b7",
+    "fiche.py": "b7c84dbcde00c95ffc0af878f15f5e406852d249c14ec9295f4de9e4a955f6a1",
+    "fixture.py": "8056764230485911159420bbbb50f7c652b3a086134534833f0e1bdb1f1168e5",
+    "ret.sh": "ea988162bd8b0195269c9ef23b82baec660865766859859775ddaf8399f90624"
+  },
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "4.40.2",
+    "tokenizers": "0.19.1",
+    "sentencepiece": "0.2.1",
+    "einops": "0.8.1",
+    "PyMuPDF": "1.26.5",
+    "numpy": "2.5.2",
+    "Pillow": "12.3.0",
+    "huggingface-hub": "0.25.2",
+    "accelerate": "0.30.1",
+    "safetensors": "0.8.0",
+    "protobuf": "7.36.2",
+    "tqdm": "4.70.1",
+    "python": "3.12.16",
+    "timm": "0.9.16",
+    "cuda": "12.8"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_free_start_MiB": 6907,
+  "driver": "620.85.02",
+  "weight_checks": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "load_s": 1.14034,
+  "parameters": 3434965792,
+  "cuda_parameters": 3152142880,
+  "dtype": "torch.bfloat16",
+  "demo_s": 7.08513,
+  "demo": {
+    "query": "Represent this query for retrieving relevant documents: What does a dog look like?",
+    "cat": 0.2578306794166565,
+    "dog": 0.33945173025131226,
+    "dog_ranked_first": true
+  },
+  "pdf_sha256": "4f447b04d8cdb00ba629565620c5f7f8fabdfd6a8e9b7f2e48c4e147538290e7",
+  "build_index_s": 1.82243,
+  "index": {
+    "shape": [
+      3,
+      2304
+    ],
+    "norms": [
+      1.0,
+      0.9999998807907104,
+      1.0
+    ],
+    "dtype": "float32",
+    "bytes": 27776,
+    "sha256": "01a7db738b7f9bb4953e5720a02dda2c87359842be16950e1c83b5b872dca558",
+    "pages": [
+      "controle.pdf_0.png",
+      "controle.pdf_1.png",
+      "controle.pdf_2.png"
+    ],
+    "dpi": 200,
+    "max_abs_diff_reencode": 0.0
+  },
+  "prefix": "Represent this query for retrieving relevant documents: ",
+  "retrieval": [
+    {
+      "question": "À quelle heure ouvre la bibliothèque universitaire ?",
+      "expected": 1,
+      "ranking": [
+        1,
+        3,
+        2
+      ],
+      "scores_by_page": [
+        0.35467368364334106,
+        0.20681941509246826,
+        0.25699520111083984
+      ],
+      "correct": true,
+      "seconds": 0.02087
+    },
+    {
+      "question": "Quelle quantité de pluie est tombée en août ?",
+      "expected": 2,
+      "ranking": [
+        2,
+        1,
+        3
+      ],
+      "scores_by_page": [
+        0.20118486881256104,
+        0.37611284852027893,
+        0.1690085083246231
+      ],
+      "correct": true,
+      "seconds": 0.02065
+    },
+    {
+      "question": "À quelle heure part le bus pour le marché ?",
+      "expected": 3,
+      "ranking": [
+        3,
+        1,
+        2
+      ],
+      "scores_by_page": [
+        0.22024497389793396,
+        0.21168355643749237,
+        0.3969590365886688
+      ],
+      "correct": true,
+      "seconds": 0.02009
+    },
+    {
+      "question": "متى تنطلق الحافلة إلى السوق؟",
+      "expected": 3,
+      "ranking": [
+        3,
+        2,
+        1
+      ],
+      "scores_by_page": [
+        0.06510739028453827,
+        0.07286285609006882,
+        0.15439774096012115
+      ],
+      "correct": true,
+      "seconds": 0.03552
+    }
+  ],
+  "top1_correct": 4,
+  "n_queries": 4,
+  "gpu_peak_allocated_MiB": 6408.3,
+  "gpu_peak_reserved_MiB": 6440.0,
+  "peak_process_rss_MiB": 5886.7,
+  "end_utc": "2026-12-16T16:46:12.900000+00:00"
+}

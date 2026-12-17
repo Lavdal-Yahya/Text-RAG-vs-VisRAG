@@ -1,0 +1,209 @@
+{
+  "questions_sha256": "54f027aaff43833c9863a1047082f3fb5644877d6e62765311396a68183b2b2f",
+  "gold_sha256": "cea078c612e459b91b8e82ed732d4f59fcbfbf8eba7580fa0df035af0e6c0c15",
+  "code": "21f9b1557124d2260465af13a9ae7523d138349be9df3dad71ae55657fdd6d6c",
+  "variants": {
+    "original": {
+      "n": 11,
+      "hits": {
+        "1": 11,
+        "5": 11,
+        "10": 11
+      },
+      "mrr10": 1.0,
+      "max_error": 1.8186030870115388e-07,
+      "answers_exact": 3,
+      "refusals": 1,
+      "ended": 12,
+      "ocr_total_s": 3.9905814539997664,
+      "median_estimated_s": 0.20305906450084876,
+      "details": {
+        "q01": {
+          "reference": "p1",
+          "rank": 1,
+          "page": "p1",
+          "answer": "La bibliothèque universitaire ouvre à 08h30.",
+          "exact": false
+        },
+        "q02": {
+          "reference": "p2",
+          "rank": 1,
+          "page": "p2",
+          "answer": "97 mm",
+          "exact": true
+        },
+        "q03": {
+          "reference": "p3",
+          "rank": 1,
+          "page": "p3",
+          "answer": "Le bus part pour le marché à 09h40.",
+          "exact": false
+        },
+        "q04": {
+          "reference": "p3",
+          "rank": 1,
+          "page": "p3",
+          "answer": "الحافلة تنطلق إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+          "exact": false
+        },
+        "q05": {
+          "reference": "p4",
+          "rank": 1,
+          "page": "p4",
+          "answer": "L'atelier de photographie a lieu le dimanche.",
+          "exact": false
+        },
+        "q06": {
+          "reference": "p5",
+          "rank": 1,
+          "page": "p5",
+          "answer": "Le 17 août",
+          "exact": false
+        },
+        "q07": {
+          "reference": "p4",
+          "rank": 1,
+          "page": "p4",
+          "answer": "36",
+          "exact": false
+        },
+        "q08": {
+          "reference": "p5",
+          "rank": 1,
+          "page": "p5",
+          "answer": "82",
+          "exact": false
+        },
+        "q09": {
+          "reference": "p6",
+          "rank": 1,
+          "page": "p6",
+          "answer": "75 MRU",
+          "exact": true
+        },
+        "q10": {
+          "reference": "p7",
+          "rank": 1,
+          "page": "p7",
+          "answer": "63",
+          "exact": true
+        },
+        "q11": {
+          "reference": "p7",
+          "rank": 1,
+          "page": "p7",
+          "answer": "La municipalité a planté 63 arbres dans le jardin.",
+          "exact": false
+        },
+        "q12": {
+          "reference": null,
+          "rank": null,
+          "page": "p6",
+          "answer": "INSUFFISANT",
+          "exact": true
+        }
+      }
+    },
+    "degraded": {
+      "n": 11,
+      "hits": {
+        "1": 11,
+        "5": 11,
+        "10": 11
+      },
+      "mrr10": 1.0,
+      "max_error": 1.5987669654826675e-07,
+      "answers_exact": 4,
+      "refusals": 1,
+      "ended": 12,
+      "ocr_total_s": 4.557739354002479,
+      "median_estimated_s": 0.15693044450199523,
+      "details": {
+        "q01": {
+          "reference": "p1",
+          "rank": 1,
+          "page": "p1",
+          "answer": "La bibliothèque universitaire ouvre à 08h30.",
+          "exact": false
+        },
+        "q02": {
+          "reference": "p2",
+          "rank": 1,
+          "page": "p2",
+          "answer": "97 mm",
+          "exact": true
+        },
+        "q03": {
+          "reference": "p3",
+          "rank": 1,
+          "page": "p3",
+          "answer": "09 h 40",
+          "exact": true
+        },
+        "q04": {
+          "reference": "p3",
+          "rank": 1,
+          "page": "p3",
+          "answer": "الحافلة تنطلق إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+          "exact": false
+        },
+        "q05": {
+          "reference": "p4",
+          "rank": 1,
+          "page": "p4",
+          "answer": "L'atelier de photographie a lieu le lundi.",
+          "exact": false
+        },
+        "q06": {
+          "reference": "p5",
+          "rank": 1,
+          "page": "p5",
+          "answer": "Le 17 août",
+          "exact": false
+        },
+        "q07": {
+          "reference": "p4",
+          "rank": 1,
+          "page": "p4",
+          "answer": "36",
+          "exact": false
+        },
+        "q08": {
+          "reference": "p5",
+          "rank": 1,
+          "page": "p5",
+          "answer": "82",
+          "exact": false
+        },
+        "q09": {
+          "reference": "p6",
+          "rank": 1,
+          "page": "p6",
+          "answer": "75 MRU",
+          "exact": true
+        },
+        "q10": {
+          "reference": "p7",
+          "rank": 1,
+          "page": "p7",
+          "answer": "63",
+          "exact": true
+        },
+        "q11": {
+          "reference": "p7",
+          "rank": 1,
+          "page": "p7",
+          "answer": "La municipalité a planté 63 arbres dans le jardin.",
+          "exact": false
+        },
+        "q12": {
+          "reference": null,
+          "rank": null,
+          "page": "p6",
+          "answer": "INSUFFISANT",
+          "exact": true
+        }
+      }
+    }
+  }
+}

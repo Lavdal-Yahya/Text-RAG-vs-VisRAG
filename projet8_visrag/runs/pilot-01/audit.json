@@ -1,0 +1,543 @@
+{
+  "methods": {
+    "text": {
+      "A": {
+        "exact": 2,
+        "median_s": 0.22303508400000283,
+        "details": {
+          "q01": {
+            "page": "p02",
+            "answer": "187",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.24543260499558528
+          },
+          "q02": {
+            "page": "p03",
+            "answer": "48,0",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.2850075360001938
+          },
+          "q03": {
+            "page": "p04",
+            "answer": "15 décembre 1897",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.21976551899933838
+          },
+          "q04": {
+            "page": "p06",
+            "answer": "7051",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.22630464900066727
+          },
+          "q05": {
+            "page": "p07",
+            "answer": "Benzرت",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.19137432100251317
+          },
+          "q06": {
+            "page": "p09",
+            "answer": "16.1.2",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.20696373100508936
+          }
+        },
+        "hits1": 6,
+        "hits5": 6,
+        "mrr10": 1.0,
+        "max_error": 1.7638992155788458e-07
+      },
+      "B": {
+        "exact": 2,
+        "median_s": 0.2158224414997676,
+        "details": {
+          "q01": {
+            "page": "p02",
+            "answer": "187",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.24028607199943508
+          },
+          "q02": {
+            "page": "p03",
+            "answer": "43,2%",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.2988784540029883
+          },
+          "q03": {
+            "page": "p04",
+            "answer": "15 décembre 1897",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.2189726860015071
+          },
+          "q04": {
+            "page": "p06",
+            "answer": "7051",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.21267219699802808
+          },
+          "q05": {
+            "page": "p07",
+            "answer": "قبلي",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.1817083050045767
+          },
+          "q06": {
+            "page": "p09",
+            "answer": "40.5",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.14398559300389024
+          }
+        },
+        "hits1": 6,
+        "hits5": 6,
+        "mrr10": 1.0,
+        "max_error": 1.5043162948646938e-07
+      },
+      "C": {
+        "exact": 2,
+        "median_s": 0.21938738149947312,
+        "details": {
+          "q01": {
+            "page": "p02",
+            "answer": "187",
+            "exact": true,
+            "rank": null,
+            "seconds": 0.24160414399739238
+          },
+          "q02": {
+            "page": "p03",
+            "answer": "48,0",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.2817659840002307
+          },
+          "q03": {
+            "page": "p04",
+            "answer": "15 décembre 1897",
+            "exact": true,
+            "rank": null,
+            "seconds": 0.21842223799831118
+          },
+          "q04": {
+            "page": "p06",
+            "answer": "7051",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.22035252500063507
+          },
+          "q05": {
+            "page": "p07",
+            "answer": "Benzرت",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.18916437799998675
+          },
+          "q06": {
+            "page": "p09",
+            "answer": "16.1.2",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.20498334899821202
+          }
+        }
+      }
+    },
+    "vis": {
+      "A": {
+        "exact": 2,
+        "median_s": 0.7909965200014994,
+        "details": {
+          "q01": {
+            "page": "p02",
+            "answer": "187",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.7816380990007019
+          },
+          "q02": {
+            "page": "p03",
+            "answer": "19,2",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.7921087909999187
+          },
+          "q03": {
+            "page": "p04",
+            "answer": "15 décembre 1897",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.8169309650002106
+          },
+          "q04": {
+            "page": "p06",
+            "answer": "287294",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.7920973260006576
+          },
+          "q05": {
+            "page": "p07",
+            "answer": "ننصر",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.7803117229959753
+          },
+          "q06": {
+            "page": "p09",
+            "answer": "1140",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.7898957140023413
+          }
+        },
+        "hits1": 6,
+        "hits5": 6,
+        "mrr10": 1.0,
+        "max_error": 1.1124262006001473e-07
+      },
+      "B": {
+        "exact": 2,
+        "median_s": 0.8014547500006302,
+        "details": {
+          "q01": {
+            "page": "p02",
+            "answer": "187",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.7975394680033787
+          },
+          "q02": {
+            "page": "p03",
+            "answer": "10,4",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.8119479060005688
+          },
+          "q03": {
+            "page": "p04",
+            "answer": "15 décembre 1897",
+            "exact": true,
+            "rank": 1,
+            "seconds": 0.8237660609993327
+          },
+          "q04": {
+            "page": "p06",
+            "answer": "287294",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.7963194909971207
+          },
+          "q05": {
+            "page": "p07",
+            "answer": "Kasserine",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.7956880429992452
+          },
+          "q06": {
+            "page": "p09",
+            "answer": "84.5",
+            "exact": false,
+            "rank": 1,
+            "seconds": 0.8053700319978816
+          }
+        },
+        "hits1": 6,
+        "hits5": 6,
+        "mrr10": 1.0,
+        "max_error": 5.992470783477977e-08
+      },
+      "C": {
+        "exact": 2,
+        "median_s": 0.7468614605004404,
+        "details": {
+          "q01": {
+            "page": "p02",
+            "answer": "187",
+            "exact": true,
+            "rank": null,
+            "seconds": 0.7437182040011976
+          },
+          "q02": {
+            "page": "p03",
+            "answer": "19,2",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.7580234109991579
+          },
+          "q03": {
+            "page": "p04",
+            "answer": "15 décembre 1897",
+            "exact": true,
+            "rank": null,
+            "seconds": 0.7669539909984451
+          },
+          "q04": {
+            "page": "p06",
+            "answer": "287294",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.7425626160002139
+          },
+          "q05": {
+            "page": "p07",
+            "answer": "ننصر",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.7370069339995098
+          },
+          "q06": {
+            "page": "p09",
+            "answer": "1140",
+            "exact": false,
+            "rank": null,
+            "seconds": 0.7500047169996833
+          }
+        }
+      }
+    }
+  },
+  "ocr": {
+    "original": {
+      "ocr_s": 19.750098620002973,
+      "cer": 0.18867924528301888,
+      "edits": 30,
+      "characters": 159,
+      "zones": [
+        {
+          "group": "q01",
+          "reference": "Les 187 campings",
+          "observed": "Les 187 campings",
+          "edits": 0,
+          "characters": 16
+        },
+        {
+          "group": "q02",
+          "reference": "Hôtels",
+          "observed": "Hôtels",
+          "edits": 0,
+          "characters": 6
+        },
+        {
+          "group": "q02",
+          "reference": "4 étoiles et plus",
+          "observed": "4 étoiles et plus",
+          "edits": 0,
+          "characters": 17
+        },
+        {
+          "group": "q02",
+          "reference": "Taux d’occupation",
+          "observed": "Taux d'occupation",
+          "edits": 1,
+          "characters": 17
+        },
+        {
+          "group": "q02",
+          "reference": "71,1",
+          "observed": "71,1",
+          "edits": 0,
+          "characters": 4
+        },
+        {
+          "group": "q03",
+          "reference": "Paris, le 15 décembre 1897.",
+          "observed": "Paris, le 15 décembre 1897.",
+          "edits": 0,
+          "characters": 27
+        },
+        {
+          "group": "q04",
+          "reference": "1893. . .",
+          "observed": "1893. , .",
+          "edits": 1,
+          "characters": 9
+        },
+        {
+          "group": "q04",
+          "reference": "Divorces.",
+          "observed": "Divorces.",
+          "edits": 0,
+          "characters": 9
+        },
+        {
+          "group": "q04",
+          "reference": "6 184",
+          "observed": "6184",
+          "edits": 1,
+          "characters": 5
+        },
+        {
+          "group": "q05",
+          "reference": "40 813",
+          "observed": "40813",
+          "edits": 1,
+          "characters": 6
+        },
+        {
+          "group": "q05",
+          "reference": "القصرين",
+          "observed": "القصرين",
+          "edits": 0,
+          "characters": 7
+        },
+        {
+          "group": "q06",
+          "reference": "Sport",
+          "observed": "Sport",
+          "edits": 0,
+          "characters": 5
+        },
+        {
+          "group": "q06",
+          "reference": "Juin-2022",
+          "observed": "i",
+          "edits": 8,
+          "characters": 9
+        },
+        {
+          "group": "q06",
+          "reference": "Taux de réussite %",
+          "observed": "",
+          "edits": 18,
+          "characters": 18
+        },
+        {
+          "group": "q06",
+          "reference": "86.5",
+          "observed": "86.5",
+          "edits": 0,
+          "characters": 4
+        }
+      ]
+    },
+    "degraded": {
+      "ocr_s": 22.224957069000084,
+      "cer": 0.2893081761006289,
+      "edits": 46,
+      "characters": 159,
+      "zones": [
+        {
+          "group": "q01",
+          "reference": "Les 187 campings",
+          "observed": "Les 187 campings",
+          "edits": 0,
+          "characters": 16
+        },
+        {
+          "group": "q02",
+          "reference": "Hôtels",
+          "observed": "Hôtels",
+          "edits": 0,
+          "characters": 6
+        },
+        {
+          "group": "q02",
+          "reference": "4 étoiles et plus",
+          "observed": "4 étoiles et plus",
+          "edits": 0,
+          "characters": 17
+        },
+        {
+          "group": "q02",
+          "reference": "Taux d’occupation",
+          "observed": "n",
+          "edits": 16,
+          "characters": 17
+        },
+        {
+          "group": "q02",
+          "reference": "71,1",
+          "observed": "71,1",
+          "edits": 0,
+          "characters": 4
+        },
+        {
+          "group": "q03",
+          "reference": "Paris, le 15 décembre 1897.",
+          "observed": "Paris, le 15 décembre 1897.",
+          "edits": 0,
+          "characters": 27
+        },
+        {
+          "group": "q04",
+          "reference": "1893. . .",
+          "observed": "1893. , .",
+          "edits": 1,
+          "characters": 9
+        },
+        {
+          "group": "q04",
+          "reference": "Divorces.",
+          "observed": "Divorces.",
+          "edits": 0,
+          "characters": 9
+        },
+        {
+          "group": "q04",
+          "reference": "6 184",
+          "observed": "6184",
+          "edits": 1,
+          "characters": 5
+        },
+        {
+          "group": "q05",
+          "reference": "40 813",
+          "observed": "40813",
+          "edits": 1,
+          "characters": 6
+        },
+        {
+          "group": "q05",
+          "reference": "القصرين",
+          "observed": "القصرين",
+          "edits": 0,
+          "characters": 7
+        },
+        {
+          "group": "q06",
+          "reference": "Sport",
+          "observed": "Sport",
+          "edits": 0,
+          "characters": 5
+        },
+        {
+          "group": "q06",
+          "reference": "Juin-2022",
+          "observed": "=",
+          "edits": 9,
+          "characters": 9
+        },
+        {
+          "group": "q06",
+          "reference": "Taux de réussite %",
+          "observed": "",
+          "edits": 18,
+          "characters": 18
+        },
+        {
+          "group": "q06",
+          "reference": "86.5",
+          "observed": "86.5",
+          "edits": 0,
+          "characters": 4
+        }
+      ]
+    }
+  },
+  "code": "c394d51c78fb6589deed9b9a3c4d6262b661e782594ec522c1a95b60e622f955",
+  "repeats_equal": 12,
+  "ended": 36
+}

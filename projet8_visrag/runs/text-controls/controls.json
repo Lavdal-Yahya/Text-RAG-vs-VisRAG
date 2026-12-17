@@ -1,0 +1,13 @@
+{
+  "rejected": {
+    "index.npy": "Index hash",
+    "p1.txt": "Changed page",
+    "index.json": "Index manifest hash"
+  },
+  "blank_skipped": 12,
+  "withheld": "p6",
+  "q09": {
+    "page": "p3",
+    "answer": "INSUFFISANT"
+  }
+}

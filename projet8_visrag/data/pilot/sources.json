@@ -1,0 +1,41 @@
+[
+  {
+    "key": "FR",
+    "title": "Insee Analyses Corse n° 54, décembre 2024",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8307561/co_ina_54.pdf",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "rights": "Source Insee, citation de la publication et du millésime.",
+    "retrieved": "2026-12-16",
+    "sha256": "56ab84381d00f4b70159d6335722380366c9df5701455a900f245b906ed58de7"
+  },
+  {
+    "key": "SC",
+    "title": "C. Moron, Journal de la Société de statistique de Paris, 39, 1898, p. 43–48",
+    "url": "https://www.numdam.org/item/JSFS_1898__39__43_0.pdf",
+    "pages": [
+      2,
+      3,
+      4
+    ],
+    "rights": "© Société de statistique de Paris, 1898. Conserver le PDF intégral et la notice Numdam. Usage local pédagogique, pas de redistribution.",
+    "retrieved": "2026-12-16",
+    "sha256": "15617b206668658ea80c9e5526f10921f748f4bffffbee9aca3cf0f32394b9bf"
+  },
+  {
+    "key": "TN",
+    "title": "INS Tunisie, Annuaire statistique de la Tunisie 2018–2022, édition 2023",
+    "url": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire_2022_1.pdf",
+    "pages": [
+      56,
+      57,
+      58
+    ],
+    "rights": "INS Tunisie, licence de redistribution non établie. Consultation locale uniquement.",
+    "retrieved": "2026-12-16",
+    "sha256": "396abf395a1cde97a38b37a6398e51f364399280391011e7f3921c59d94855be"
+  }
+]

@@ -1,0 +1,13 @@
+PROJET 08 / TEST TECHNIQUE
+
+Bibliothèque universitaire
+
+Prêt de livres et salle de lecture
+
+Services aux étudiants
+
+Ouverture 08 h 30
+Fermeture 18h00
+Durée du prêt 14 jours
+
+Données fictives, hors corpus expérimental

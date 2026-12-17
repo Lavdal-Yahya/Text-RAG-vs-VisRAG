@@ -1,0 +1,740 @@
+[
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Bibliothèque universitaire",
+    "observed": "Bibliothèque universitaire",
+    "edits": 0,
+    "characters": 26
+  },
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Ouverture",
+    "observed": "Ouverture",
+    "edits": 0,
+    "characters": 9
+  },
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "value",
+    "reference": "08 h 30",
+    "observed": "08 h 30",
+    "edits": 0,
+    "characters": 7
+  },
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Fermeture",
+    "observed": "Fermeture",
+    "edits": 0,
+    "characters": 9
+  },
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "value",
+    "reference": "18 h 00",
+    "observed": "18h00",
+    "edits": 2,
+    "characters": 7
+  },
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Durée du prêt",
+    "observed": "Durée du prêt",
+    "edits": 0,
+    "characters": 13
+  },
+  {
+    "page": "p1",
+    "quality": "original",
+    "group": "value",
+    "reference": "14 jours",
+    "observed": "14 jours",
+    "edits": 0,
+    "characters": 8
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Pluie et précipitations",
+    "observed": "Pluie et précipitations",
+    "edits": 0,
+    "characters": 23
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Juillet",
+    "observed": "Juillet",
+    "edits": 0,
+    "characters": 7
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "value",
+    "reference": "42 mm",
+    "observed": "42 mm",
+    "edits": 0,
+    "characters": 5
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Août",
+    "observed": "Août",
+    "edits": 0,
+    "characters": 4
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "value",
+    "reference": "97 mm",
+    "observed": "97 mm",
+    "edits": 0,
+    "characters": 5
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Septembre",
+    "observed": "Septembre",
+    "edits": 0,
+    "characters": 9
+  },
+  {
+    "page": "p2",
+    "quality": "original",
+    "group": "value",
+    "reference": "61 mm",
+    "observed": "61 mm",
+    "edits": 0,
+    "characters": 5
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Horaires des bus",
+    "observed": "Horaires des bus",
+    "edits": 0,
+    "characters": 16
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Gare routière",
+    "observed": "Gare routière",
+    "edits": 0,
+    "characters": 13
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "value",
+    "reference": "07 h 15",
+    "observed": "07h15",
+    "edits": 2,
+    "characters": 7
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Marché",
+    "observed": "Marché",
+    "edits": 0,
+    "characters": 6
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "value",
+    "reference": "09 h 40",
+    "observed": "09 h 40",
+    "edits": 0,
+    "characters": 7
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Port",
+    "observed": "Port",
+    "edits": 0,
+    "characters": 4
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "value",
+    "reference": "11 h 05",
+    "observed": "11h05",
+    "edits": 2,
+    "characters": 7
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "ar",
+    "reference": "مواعيد الحافلات",
+    "observed": "مواعيد الحافلات",
+    "edits": 0,
+    "characters": 15
+  },
+  {
+    "page": "p3",
+    "quality": "original",
+    "group": "ar",
+    "reference": "تنطلق الحافلة إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+    "observed": "تنطلق الحافلة إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+    "edits": 0,
+    "characters": 62
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Centre culturel du littoral",
+    "observed": "Centre culturel du littoral",
+    "edits": 0,
+    "characters": 27
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Programme des activités",
+    "observed": "Programme des activités",
+    "edits": 0,
+    "characters": 23
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Salle de réunion : 36",
+    "observed": "Salle de réunion : 36",
+    "edits": 0,
+    "characters": 21
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Clôture des inscriptions le 17 août.",
+    "observed": "Clôture des inscriptions le 17 août.",
+    "edits": 0,
+    "characters": 36
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "ar",
+    "reference": "المركز الثقافي",
+    "observed": "المركز الثقافي",
+    "edits": 0,
+    "characters": 14
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "ar",
+    "reference": "تقام ورشة التصوير يوم الأحد",
+    "observed": "تقام ورشة | لتصوير يوم الأحد",
+    "edits": 2,
+    "characters": 27
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "ar",
+    "reference": "تبدأ دروس الخط في الصباح",
+    "observed": "تبدأ دروس الخط في الصباح",
+    "edits": 0,
+    "characters": 24
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "ar",
+    "reference": "عدد المقاعد المتاحة ٢٥",
+    "observed": "Fo المقاعد المتاحة sac",
+    "edits": 6,
+    "characters": 22
+  },
+  {
+    "page": "p4",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Données fictives pour le contrôle technique",
+    "observed": "Données fictives pour le contrôle technique",
+    "edits": 0,
+    "characters": 43
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Centre culturel du littoral",
+    "observed": "Centre culturel du littoral",
+    "edits": 0,
+    "characters": 27
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Programme des activités",
+    "observed": "Programme des activités",
+    "edits": 0,
+    "characters": 23
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Salle de réunion : 82",
+    "observed": "Salle de réunion : 82",
+    "edits": 0,
+    "characters": 21
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Clôture des inscriptions le 17 août.",
+    "observed": "Clôture des inscriptions le 17 août.",
+    "edits": 0,
+    "characters": 36
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "ar",
+    "reference": "المركز الثقافي",
+    "observed": "المركز الثقافي",
+    "edits": 0,
+    "characters": 14
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "ar",
+    "reference": "تقام ورشة التصوير يوم الخميس",
+    "observed": "تقام ورشة التصوير يوم الخميس",
+    "edits": 0,
+    "characters": 28
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "ar",
+    "reference": "تبدأ دروس الخط في الصباح",
+    "observed": "تبدأ دروس الخط في الصباح",
+    "edits": 0,
+    "characters": 24
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "ar",
+    "reference": "عدد المقاعد المتاحة ٤٨",
+    "observed": "EA المقاعد المتاحة sac",
+    "edits": 6,
+    "characters": 22
+  },
+  {
+    "page": "p5",
+    "quality": "original",
+    "group": "fr",
+    "reference": "Données fictives pour le contrôle technique",
+    "observed": "Données fictives pour le contrôle technique",
+    "edits": 0,
+    "characters": 43
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Bibliothèque universitaire",
+    "observed": "Bibliothèque universitaire",
+    "edits": 0,
+    "characters": 26
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Ouverture",
+    "observed": "Ouverture",
+    "edits": 0,
+    "characters": 9
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "08 h 30",
+    "observed": "08 h 30",
+    "edits": 0,
+    "characters": 7
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Fermeture",
+    "observed": "Fermeture",
+    "edits": 0,
+    "characters": 9
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "18 h 00",
+    "observed": "18h00",
+    "edits": 2,
+    "characters": 7
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Durée du prêt",
+    "observed": "Durée du prêt",
+    "edits": 0,
+    "characters": 13
+  },
+  {
+    "page": "p1",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "14 jours",
+    "observed": "14 jours",
+    "edits": 0,
+    "characters": 8
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Pluie et précipitations",
+    "observed": "Pluie et précipitations",
+    "edits": 0,
+    "characters": 23
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Juillet",
+    "observed": "Juillet",
+    "edits": 0,
+    "characters": 7
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "42 mm",
+    "observed": "42 mm",
+    "edits": 0,
+    "characters": 5
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Août",
+    "observed": "Août",
+    "edits": 0,
+    "characters": 4
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "97 mm",
+    "observed": "97 mm",
+    "edits": 0,
+    "characters": 5
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Septembre",
+    "observed": "Septembre",
+    "edits": 0,
+    "characters": 9
+  },
+  {
+    "page": "p2",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "61 mm",
+    "observed": "61 mm",
+    "edits": 0,
+    "characters": 5
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Horaires des bus",
+    "observed": "Horaires des bus",
+    "edits": 0,
+    "characters": 16
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Gare routière",
+    "observed": "Gare routière",
+    "edits": 0,
+    "characters": 13
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "07 h 15",
+    "observed": "07h15",
+    "edits": 2,
+    "characters": 7
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Marché",
+    "observed": "Marché",
+    "edits": 0,
+    "characters": 6
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "09 h 40",
+    "observed": "09 h 40",
+    "edits": 0,
+    "characters": 7
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Port",
+    "observed": "Port",
+    "edits": 0,
+    "characters": 4
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "value",
+    "reference": "11 h 05",
+    "observed": "11h05",
+    "edits": 2,
+    "characters": 7
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "مواعيد الحافلات",
+    "observed": "مواعيد الحافلات",
+    "edits": 0,
+    "characters": 15
+  },
+  {
+    "page": "p3",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "تنطلق الحافلة إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+    "observed": "تنطلق الحافلة إلى السوق في الساعة التاسعة وأربعين دقيقة صباحا.",
+    "edits": 0,
+    "characters": 62
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Centre culturel du littoral",
+    "observed": "Centre culturel du littoral",
+    "edits": 0,
+    "characters": 27
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Programme des activités",
+    "observed": "Programme des activités",
+    "edits": 0,
+    "characters": 23
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Salle de réunion : 36",
+    "observed": "Salle de réunion : 36",
+    "edits": 0,
+    "characters": 21
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Clôture des inscriptions le 17 août.",
+    "observed": "Clôture des inscriptions le 17 août.",
+    "edits": 0,
+    "characters": 36
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "المركز الثقافي",
+    "observed": "المركز الثقافي",
+    "edits": 0,
+    "characters": 14
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "تقام ورشة التصوير يوم الأحد",
+    "observed": "تقام ورشة التصوير يوم الأحد",
+    "edits": 0,
+    "characters": 27
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "تبدأ دروس الخط في الصباح",
+    "observed": "تبدأ دروس الخط في الصباح",
+    "edits": 0,
+    "characters": 24
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "عدد المقاعد المتاحة ٢٥",
+    "observed": "Fo المقاعد المتاحة sac",
+    "edits": 6,
+    "characters": 22
+  },
+  {
+    "page": "p4",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Données fictives pour le contrôle technique",
+    "observed": "Données fictives pour le contrôle technique",
+    "edits": 0,
+    "characters": 43
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Centre culturel du littoral",
+    "observed": "Centre culturel du littoral",
+    "edits": 0,
+    "characters": 27
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Programme des activités",
+    "observed": "Programme des activités",
+    "edits": 0,
+    "characters": 23
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Salle de réunion : 82",
+    "observed": "Salle de réunion : 82",
+    "edits": 0,
+    "characters": 21
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Clôture des inscriptions le 17 août.",
+    "observed": "Clôture des inscriptions le 17 août.",
+    "edits": 0,
+    "characters": 36
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "المركز الثقافي",
+    "observed": "المركز الثقافي",
+    "edits": 0,
+    "characters": 14
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "تقام ورشة التصوير يوم الخميس",
+    "observed": "تقام ورشة التصوير يوم الخميس",
+    "edits": 0,
+    "characters": 28
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "تبدأ دروس الخط في الصباح",
+    "observed": "تبدأ دروس الخط في الصباح",
+    "edits": 0,
+    "characters": 24
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "ar",
+    "reference": "عدد المقاعد المتاحة ٤٨",
+    "observed": "EA المقاعد المتاحة sac",
+    "edits": 6,
+    "characters": 22
+  },
+  {
+    "page": "p5",
+    "quality": "degraded",
+    "group": "fr",
+    "reference": "Données fictives pour le contrôle technique",
+    "observed": "Données fictives pour le contrôle technique",
+    "edits": 0,
+    "characters": 43
+  }
+]

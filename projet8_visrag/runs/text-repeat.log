@@ -1,0 +1,5 @@
+runs/text-01 original {'n': 11, 'hits': {1: 11, 5: 11, 10: 11}, 'mrr10': 1.0, 'max_error': 1.8186030870115388e-07, 'answers_exact': 3, 'refusals': 1, 'ended': 12, 'ocr_total_s': 3.841606761001458, 'median_estimated_s': 0.20386404900000343}
+runs/text-01 degraded {'n': 11, 'hits': {1: 11, 5: 11, 10: 11}, 'mrr10': 1.0, 'max_error': 1.5987669654826675e-07, 'answers_exact': 4, 'refusals': 1, 'ended': 12, 'ocr_total_s': 4.376797697994334, 'median_estimated_s': 0.15331801049978822}
+runs/text-02 original {'n': 11, 'hits': {1: 11, 5: 11, 10: 11}, 'mrr10': 1.0, 'max_error': 1.8186030870115388e-07, 'answers_exact': 3, 'refusals': 1, 'ended': 12, 'ocr_total_s': 3.9905814539997664, 'median_estimated_s': 0.20305906450084876}
+runs/text-02 degraded {'n': 11, 'hits': {1: 11, 5: 11, 10: 11}, 'mrr10': 1.0, 'max_error': 1.5987669654826675e-07, 'answers_exact': 4, 'refusals': 1, 'ended': 12, 'ocr_total_s': 4.557739354002479, 'median_estimated_s': 0.15693044450199523}
+Identical files: 51 Identical rankings, prompts and generations: 24

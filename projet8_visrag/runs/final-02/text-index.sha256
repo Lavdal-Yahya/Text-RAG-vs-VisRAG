@@ -1,0 +1,7 @@
+fd46d61d017898081302b0e44aea9c71d4d4cc28256b97d8b33f1ccfbeacb2d8  runs/final-02/original/index.json
+84897ce36f5cea8b3151adb9eb7bad7a92883a4dd57fa7a713c4df591aabc13c  runs/final-02/original/index.npy
+3a1495d87dea82f8e3c181abbb5e669b167f52cd3bd348ef45554659e0e00825  runs/final-02/text/original.npy
+0edae1f05968ec918359ab4fe79f284fe820dde73b7caaa883a378a3540cd58a  runs/final-02/degraded/index.json
+7d42f78384dff8375a3fbf78b5b602ace895adb642f23de049e3859cb91a5262  runs/final-02/degraded/index.npy
+3a1495d87dea82f8e3c181abbb5e669b167f52cd3bd348ef45554659e0e00825  runs/final-02/text/degraded.npy
+8d34cccbb1a92275d932f0b3c26805a47315d76256a05a6f67cc4396abf9bda9  runs/final-02/text/search.json

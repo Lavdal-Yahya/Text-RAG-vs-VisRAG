@@ -1,0 +1,257 @@
+[
+  {
+    "id": "F1",
+    "group": "natif-fr",
+    "source": "Insee Analyses Hauts-de-France n° 183",
+    "family": "Hauts-de-France",
+    "period": "2022",
+    "pages": [
+      1,
+      2,
+      4
+    ],
+    "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8312050/np_ina_183.pdf",
+    "sha256": "7394e5edd81b4855c40af3cdc7abc5bc6eec12126b7525c45538ddb07227776b",
+    "bytes": 1828963,
+    "accessed": "2026-12-16",
+    "rights": "Insee. Citer le numéro et le millésime."
+  },
+  {
+    "id": "F2",
+    "group": "natif-fr",
+    "source": "Insee Analyses Hauts-de-France n° 205",
+    "family": "Hauts-de-France",
+    "period": "2023",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8683871/np_ina_205.pdf",
+    "sha256": "dabec5ccbf753302aea5ae1486b5abd91300d8f464e625d25a198d57e8df52fb",
+    "bytes": 846318,
+    "accessed": "2026-12-16",
+    "rights": "Insee. Citer le numéro et le millésime."
+  },
+  {
+    "id": "F3",
+    "group": "natif-fr",
+    "source": "Insee Analyses Normandie n° 135",
+    "family": "Normandie",
+    "period": "2022",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8311618/nr_ina_135.pdf",
+    "sha256": "3b66bf4629d2bde1651a8646c40d199b4601b79e1ad41284ad2cae3bbb80b54f",
+    "bytes": 1599401,
+    "accessed": "2026-12-16",
+    "rights": "Insee. Citer le numéro et le millésime."
+  },
+  {
+    "id": "F4",
+    "group": "natif-fr",
+    "source": "Insee Analyses Pays de la Loire n° 138",
+    "family": "Pays de la Loire",
+    "period": "2022",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8312568/pa_ina_138.pdf",
+    "sha256": "16adbc4b34a2f455a2a61b19ff7c1e08154b2158c1eb3f76f5aee11fca37ffeb",
+    "bytes": 2106142,
+    "accessed": "2026-12-16",
+    "rights": "Insee. Citer le numéro et le millésime."
+  },
+  {
+    "id": "F5",
+    "group": "natif-fr",
+    "source": "Insee Analyses Pays de la Loire n° 152",
+    "family": "Pays de la Loire",
+    "period": "2023",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8684348/pa_ina_152.pdf",
+    "sha256": "809a1944640b4cfe6bfbd42f0df43120e5c6c3c50bb20bdca4a18dfa1b9764f4",
+    "bytes": 2930685,
+    "accessed": "2026-12-16",
+    "rights": "Insee. Citer le numéro et le millésime."
+  },
+  {
+    "id": "S1",
+    "group": "scan-fr",
+    "source": "La population de la France en 1876 et en 1881 · JSFS 1882",
+    "family": "Dénombrements français",
+    "period": "1876–1881",
+    "pages": [
+      2,
+      4,
+      6
+    ],
+    "url": "https://www.numdam.org/item/JSFS_1882__23__232_0.pdf",
+    "sha256": "ebf850d2dc6cc0f62d8e952627f48c2bae64f6ddc2e3076d70d045ced9938199",
+    "bytes": 669427,
+    "accessed": "2026-12-16",
+    "rights": "Société de statistique de Paris. Conserver la notice Numdam dans le PDF complet. Usage local uniquement."
+  },
+  {
+    "id": "S2",
+    "group": "scan-fr",
+    "source": "E. Cheysson, Les premiers résultats du dénombrement de 1886 et les communes de moins de 100 habitants · JSFS 1887",
+    "family": "Dénombrements français",
+    "period": "1886",
+    "pages": [
+      8,
+      10,
+      11
+    ],
+    "url": "https://www.numdam.org/item/JSFS_1887__28__196_0.pdf",
+    "sha256": "1c5e403aa28cecbabf010a7cf8e2632c9b52b2700f44fac4f79a63d84547f7ce",
+    "bytes": 1420850,
+    "accessed": "2026-12-16",
+    "rights": "Société de statistique de Paris. Conserver la notice Numdam dans le PDF complet. Usage local uniquement."
+  },
+  {
+    "id": "S3",
+    "group": "scan-fr",
+    "source": "E. Levasseur, Résultats statistiques du recensement de la population effectué le 24 mars 1901 · JSFS 1905",
+    "family": "Dénombrements français",
+    "period": "1901",
+    "pages": [
+      4,
+      5,
+      7
+    ],
+    "url": "https://www.numdam.org/item/JSFS_1905__46__326_0.pdf",
+    "sha256": "7caae7d4237b8ada5b8f8e14123ddf8f43af6ac24eebd1c5629960db1e0778e0",
+    "bytes": 1103742,
+    "accessed": "2026-12-16",
+    "rights": "Société de statistique de Paris. Conserver la notice Numdam dans le PDF complet. Usage local uniquement."
+  },
+  {
+    "id": "S4",
+    "group": "scan-fr",
+    "source": "Ministère de l’intérieur, Rapport au président de la République française · JSFS 1907",
+    "family": "Dénombrements français",
+    "period": "1901–1906",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "url": "https://www.numdam.org/item/JSFS_1907__48__20_0.pdf",
+    "sha256": "0135aa57ebd1342f2bd2f0490efdb39f99c99454f3155470e5700f1331a0c91b",
+    "bytes": 1101114,
+    "accessed": "2026-12-16",
+    "rights": "Société de statistique de Paris. Conserver la notice Numdam dans le PDF complet. Usage local uniquement."
+  },
+  {
+    "id": "S5",
+    "group": "scan-fr",
+    "source": "M. Huber, Le recensement de la population française en 1911 · JSFS 1912",
+    "family": "Dénombrements français",
+    "period": "1906–1911",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "url": "https://www.numdam.org/item/JSFS_1912__53__141_0.pdf",
+    "sha256": "84d46a2683362512d96ec0c70e0ec8adbd83bd6bd5b0d6e2c6590ac89b87eac7",
+    "bytes": 788469,
+    "accessed": "2026-12-16",
+    "rights": "Société de statistique de Paris. Conserver la notice Numdam dans le PDF complet. Usage local uniquement."
+  },
+  {
+    "id": "B1",
+    "group": "natif-fr-ar",
+    "source": "INS Tunisie, RGPH 2014, vol. 3 · Démographie et fécondité",
+    "family": "Gouvernorats et milieux de résidence",
+    "period": "2014",
+    "pages": [
+      44,
+      53,
+      54
+    ],
+    "url": "https://ins.tn/sites/default/files/publication/pdf/RGPH%202014-V3.pdf",
+    "sha256": "1d997bb50417a720277ea3ec7d46aed68880773ef55dae5322aaf74f7c2b8fd8",
+    "bytes": 4028562,
+    "accessed": "2026-12-16",
+    "rights": "INS Tunisie. Consultation locale uniquement, licence de redistribution non établie."
+  },
+  {
+    "id": "B2",
+    "group": "natif-fr-ar",
+    "source": "INS Tunisie, RGPH 2014, vol. 4 · Éducation",
+    "family": "Gouvernorats et milieux de résidence",
+    "period": "2014",
+    "pages": [
+      38,
+      40,
+      42
+    ],
+    "url": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/RGPH%202014-V4.pdf",
+    "sha256": "b285cfbef342c72b97b70a47be36435d3298418f8a8457816544b36547fea9bb",
+    "bytes": 2944882,
+    "accessed": "2026-12-16",
+    "rights": "INS Tunisie. Consultation locale uniquement, licence de redistribution non établie."
+  },
+  {
+    "id": "B3",
+    "group": "natif-fr-ar",
+    "source": "INS Tunisie, RGPH 2014, vol. 5 · Migrations",
+    "family": "Gouvernorats et milieux de résidence",
+    "period": "2014",
+    "pages": [
+      33,
+      39,
+      42
+    ],
+    "url": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/RGPH%202014-V5.pdf",
+    "sha256": "fe17351119d659a4f9e191e91c957ac0699b3891142a514b1c411a45ec11528b",
+    "bytes": 5817617,
+    "accessed": "2026-12-16",
+    "rights": "INS Tunisie. Consultation locale uniquement, licence de redistribution non établie."
+  },
+  {
+    "id": "B4",
+    "group": "natif-fr-ar",
+    "source": "INS Tunisie, RGPH 2014, vol. 6 · Logements et ménages",
+    "family": "Gouvernorats et milieux de résidence",
+    "period": "2014",
+    "pages": [
+      63,
+      64,
+      65
+    ],
+    "url": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/RGPH%202014-V6.pdf",
+    "sha256": "a90e6f2d354aec8bed21f072add74bb5f2a636e89e1a68f44f8b2ff8a5dc029f",
+    "bytes": 8868076,
+    "accessed": "2026-12-16",
+    "rights": "INS Tunisie. Consultation locale uniquement, licence de redistribution non établie."
+  },
+  {
+    "id": "B5",
+    "group": "natif-fr-ar",
+    "source": "INS Tunisie, RGPH 2014, vol. 9 · Activité économique",
+    "family": "Gouvernorats et milieux de résidence",
+    "period": "2014",
+    "pages": [
+      136,
+      137,
+      138
+    ],
+    "url": "https://ins.tn/sites/default/files/publication/pdf/RGPH%202014-V9.pdf",
+    "sha256": "bfb54ee14826205e22f43d38a7659b36a4907ca7c269ef303068078d548ca942",
+    "bytes": 4775550,
+    "accessed": "2026-12-16",
+    "rights": "INS Tunisie. Consultation locale uniquement, licence de redistribution non établie."
+  }
+]

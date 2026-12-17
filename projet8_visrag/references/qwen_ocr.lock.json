@@ -1,0 +1,111 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "revision": "1860c46f12b7449d0f5b426a7474ab715342bc65",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "kind": "git-blob",
+      "hash": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+    },
+    {
+      "name": "LICENSE",
+      "size": 11343,
+      "kind": "git-blob",
+      "hash": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab"
+    },
+    {
+      "name": "README.md",
+      "size": 17431,
+      "kind": "git-blob",
+      "hash": "261db1c879d37d51ba3c0c8f39e0fba0b8acecaf"
+    },
+    {
+      "name": "chat_template.json",
+      "size": 1050,
+      "kind": "git-blob",
+      "hash": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24"
+    },
+    {
+      "name": "config.json",
+      "size": 1196,
+      "kind": "git-blob",
+      "hash": "8e922d54443e7d2ad46c01baea1b772ecbc6228e"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 272,
+      "kind": "git-blob",
+      "hash": "896384ee102f9a2696e2f6eb02ba5a143f198fac"
+    },
+    {
+      "name": "merges.txt",
+      "size": 1671839,
+      "kind": "git-blob",
+      "hash": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "size": 3988609112,
+      "kind": "sha256",
+      "hash": "994ac2b03f97de8bc647d0fe5eba2e4b632b3e28dc03574c29bdfc36cf47e1b9"
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "size": 429441656,
+      "kind": "sha256",
+      "hash": "92540d8353c8d226a589a3b179bdb33851c970ee2cc2ac7ba035f79425e7b833"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 56411,
+      "kind": "git-blob",
+      "hash": "293d54cd8408e82d1bdd2eabd07d9311eb406b52"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 347,
+      "kind": "git-blob",
+      "hash": "c8bf52bdaee98b049e28da3ef94119f896b03a8d"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 7029741,
+      "kind": "git-blob",
+      "hash": "f5195cf97e3c90290b670d48a7c46fef5f145ebc"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 4190,
+      "kind": "git-blob",
+      "hash": "ecbc13d75ff851c4f1e57990064f81303b2494f6"
+    },
+    {
+      "name": "vocab.json",
+      "size": 2776833,
+      "kind": "git-blob",
+      "hash": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  ],
+  "tessdata_commit": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "langs": [
+    {
+      "name": "LICENSE",
+      "size": 10173,
+      "kind": "git-blob",
+      "hash": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe"
+    },
+    {
+      "name": "ara.traineddata",
+      "size": 12603724,
+      "kind": "git-blob",
+      "hash": "4b687c7d54c86cf6219aebe781b47284fd5d41f0"
+    },
+    {
+      "name": "fra.traineddata",
+      "size": 3972885,
+      "kind": "git-blob",
+      "hash": "f73e7dec0669dbac6443d8f83054b8b2a3146729"
+    }
+  ]
+}

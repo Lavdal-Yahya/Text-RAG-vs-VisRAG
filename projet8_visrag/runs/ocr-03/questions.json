@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ouverture",
+    "page": "p1",
+    "question": "À quelle heure ouvre la bibliothèque universitaire ?"
+  },
+  {
+    "id": "pluie",
+    "page": "p2",
+    "question": "Quelle quantité de pluie est tombée en août ?"
+  },
+  {
+    "id": "bus_fr",
+    "page": "p3",
+    "question": "À quelle heure part le bus pour le marché ?"
+  },
+  {
+    "id": "bus_ar",
+    "page": "p3",
+    "question": "متى تنطلق الحافلة إلى السوق؟"
+  },
+  {
+    "id": "salle_p4",
+    "page": "p4",
+    "question": "Quel est le numéro de la salle de réunion ? Donne uniquement le numéro."
+  },
+  {
+    "id": "jour_ar_p4",
+    "page": "p4",
+    "question": "في أي يوم تُقام ورشة التصوير؟ اذكر اسم اليوم فقط."
+  },
+  {
+    "id": "jour_fr_p4",
+    "page": "p4",
+    "question": "Quel jour a lieu l’atelier de photographie ? Réponds par le jour en français."
+  },
+  {
+    "id": "places_p4",
+    "page": "p4",
+    "question": "كم عدد المقاعد المتاحة؟ اذكر الرقم فقط."
+  },
+  {
+    "id": "absent_p4",
+    "page": "p4",
+    "question": "Quel est le tarif du stationnement ?"
+  },
+  {
+    "id": "salle_p5",
+    "page": "p5",
+    "question": "Quel est le numéro de la salle de réunion ? Donne uniquement le numéro."
+  },
+  {
+    "id": "jour_ar_p5",
+    "page": "p5",
+    "question": "في أي يوم تُقام ورشة التصوير؟ اذكر اسم اليوم فقط."
+  },
+  {
+    "id": "jour_fr_p5",
+    "page": "p5",
+    "question": "Quel jour a lieu l’atelier de photographie ? Réponds par le jour en français."
+  },
+  {
+    "id": "places_p5",
+    "page": "p5",
+    "question": "كم عدد المقاعد المتاحة؟ اذكر الرقم فقط."
+  },
+  {
+    "id": "absent_p5",
+    "page": "p5",
+    "question": "Quel est le tarif du stationnement ?"
+  }
+]

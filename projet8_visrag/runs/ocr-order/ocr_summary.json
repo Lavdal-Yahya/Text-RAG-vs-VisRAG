@@ -1,0 +1,131 @@
+{
+  "timestamp": "2026-12-16T17:02:53.590664+00:00",
+  "tesseract": "tesseract 5.5.5",
+  "tessdata_revision": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "settings": [
+    ".runtime/tessdata",
+    "--dpi",
+    "200",
+    "-l",
+    "ara+fra",
+    "--oem",
+    "1",
+    "--psm",
+    "3",
+    "-c",
+    "tessedit_create_txt=1",
+    "-c",
+    "tessedit_create_tsv=1"
+  ],
+  "timings": [
+    {
+      "page": "p1",
+      "quality": "original",
+      "seconds": 0.29665,
+      "stderr": ""
+    },
+    {
+      "page": "p2",
+      "quality": "original",
+      "seconds": 0.28259,
+      "stderr": ""
+    },
+    {
+      "page": "p3",
+      "quality": "original",
+      "seconds": 0.4107,
+      "stderr": ""
+    },
+    {
+      "page": "p4",
+      "quality": "original",
+      "seconds": 0.37177,
+      "stderr": ""
+    },
+    {
+      "page": "p5",
+      "quality": "original",
+      "seconds": 0.38626,
+      "stderr": ""
+    },
+    {
+      "page": "p1",
+      "quality": "degraded",
+      "seconds": 0.35202,
+      "stderr": ""
+    },
+    {
+      "page": "p2",
+      "quality": "degraded",
+      "seconds": 0.3196,
+      "stderr": ""
+    },
+    {
+      "page": "p3",
+      "quality": "degraded",
+      "seconds": 0.49311,
+      "stderr": ""
+    },
+    {
+      "page": "p4",
+      "quality": "degraded",
+      "seconds": 0.47009,
+      "stderr": ""
+    },
+    {
+      "page": "p5",
+      "quality": "degraded",
+      "seconds": 0.47656,
+      "stderr": ""
+    }
+  ],
+  "groups": {
+    "original_fr": {
+      "regions": 22,
+      "exact": 22,
+      "edits": 0,
+      "characters": 439,
+      "cer": 0.0
+    },
+    "original_value": {
+      "regions": 9,
+      "exact": 6,
+      "edits": 6,
+      "characters": 58,
+      "cer": 0.10344827586206896
+    },
+    "original_ar": {
+      "regions": 10,
+      "exact": 7,
+      "edits": 14,
+      "characters": 252,
+      "cer": 0.05555555555555555
+    },
+    "degraded_fr": {
+      "regions": 22,
+      "exact": 22,
+      "edits": 0,
+      "characters": 439,
+      "cer": 0.0
+    },
+    "degraded_value": {
+      "regions": 9,
+      "exact": 6,
+      "edits": 6,
+      "characters": 58,
+      "cer": 0.10344827586206896
+    },
+    "degraded_ar": {
+      "regions": 10,
+      "exact": 6,
+      "edits": 17,
+      "characters": 252,
+      "cer": 0.06746031746031746
+    }
+  },
+  "threads": "2",
+  "code": {
+    "ocr_check.py": "67fb84103841474b1380d526111dc469e4ed8fd882d467c96acd5309f1cc6926",
+    "reader_fixture.py": "638355c2cb8e538c6200e9a0dcba3b6285d1989f8a6f488099145f787c8075ce"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "sources": 15,
+  "pages": 45,
+  "variants": 90,
+  "targets": 30,
+  "distractors": [
+    "p003",
+    "p005",
+    "p008",
+    "p016",
+    "p017",
+    "p019",
+    "p024",
+    "p026",
+    "p030",
+    "p032",
+    "p033",
+    "p035",
+    "p036",
+    "p042",
+    "p045"
+  ],
+  "quotas_text_table_layout": {
+    "natif-fr": [
+      4,
+      3,
+      3
+    ],
+    "scan-fr": [
+      3,
+      4,
+      3
+    ],
+    "natif-fr-ar": [
+      3,
+      3,
+      4
+    ]
+  },
+  "arabic_required": 5,
+  "regions": 60,
+  "closest_layouts": [
+    {
+      "a": "p019",
+      "b": "p037",
+      "similarity": 0.987396
+    },
+    {
+      "a": "p010",
+      "b": "p011",
+      "similarity": 0.969502
+    },
+    {
+      "a": "p004",
+      "b": "p034",
+      "similarity": 0.956639
+    },
+    {
+      "a": "p004",
+      "b": "p005",
+      "similarity": 0.941654
+    },
+    {
+      "a": "p005",
+      "b": "p034",
+      "similarity": 0.940639
+    },
+    {
+      "a": "p013",
+      "b": "p033",
+      "similarity": 0.872368
+    },
+    {
+      "a": "p003",
+      "b": "p038",
+      "similarity": 0.817977
+    },
+    {
+      "a": "p006",
+      "b": "p043",
+      "similarity": 0.803123
+    },
+    {
+      "a": "p013",
+      "b": "p022",
+      "similarity": 0.77337
+    },
+    {
+      "a": "p022",
+      "b": "p037",
+      "similarity": 0.772935
+    },
+    {
+      "a": "p029",
+      "b": "p037",
+      "similarity": 0.770612
+    },
+    {
+      "a": "p010",
+      "b": "p024",
+      "similarity": 0.770543
+    }
+  ],
+  "pilot_comparison": [
+    {
+      "a": "p018",
+      "b": "p01",
+      "similarity": 0.737644
+    },
+    {
+      "a": "p041",
+      "b": "p01",
+      "similarity": 0.70157
+    },
+    {
+      "a": "p043",
+      "b": "p01",
+      "similarity": 0.692041
+    },
+    {
+      "a": "p006",
+      "b": "p01",
+      "similarity": 0.691014
+    },
+    {
+      "a": "p009",
+      "b": "p01",
+      "similarity": 0.656697
+    },
+    {
+      "a": "p033",
+      "b": "p01",
+      "similarity": 0.49348
+    },
+    {
+      "a": "p013",
+      "b": "p01",
+      "similarity": 0.485423
+    },
+    {
+      "a": "p003",
+      "b": "p01",
+      "similarity": 0.484256
+    },
+    {
+      "a": "p040",
+      "b": "p05",
+      "similarity": 0.470235
+    },
+    {
+      "a": "p038",
+      "b": "p01",
+      "similarity": 0.468322
+    },
+    {
+      "a": "p022",
+      "b": "p01",
+      "similarity": 0.467809
+    },
+    {
+      "a": "p037",
+      "b": "p01",
+      "similarity": 0.46717
+    }
+  ],
+  "sha256": {
+    "sources.json": "98419fb4e9126ce8e7eff1babe964a31b6a0ef5e9973e7446d64fc1f8942e8e3",
+    "pages.json": "af2304df19cb115cbce43ce95fbc214ba45911913ee53b15e926315b383153da",
+    "questions.jsonl": "ab585c680e06ee3d7809fb1a27a1ac7e3ec148654185cb163800e3db1fb25a07",
+    "gold.jsonl": "c6684b9066f24700e76691551403df610d8a0391a23de587e66afd1ad3e68da5",
+    "corpus_check.py": "1ce518e7d34ccc3bd7ccce961e9ada511d23a94c83297041aa015d12a3d8601a",
+    "corpus.py": "d7c58a3aacbb686050949842d7db7f880aa5bfa11d6032fcb2d9f46828a660be",
+    "reader_fixture.py": "638355c2cb8e538c6200e9a0dcba3b6285d1989f8a6f488099145f787c8075ce"
+  }
+}

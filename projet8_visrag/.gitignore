@@ -1,0 +1,46 @@
+.runtime/
+__pycache__/
+*.part
+
+# Public pilot documents, renderings and full OCR contexts stay local.
+runs/pilot-*/original/
+runs/pilot-*/degraded/
+runs/pilot-*/generations*.jsonl
+tmp/pdfs/
+
+# Local corpus files, including the original publication notices.
+runs/final-*/original/*
+runs/final-*/degraded/*
+runs/final-*/generations*.jsonl
+
+# Full-page reader inputs and evidence excerpts used only for local audit.
+runs/final-*/review-pixels/
+tmp/final-review/
+
+# The paper is available from the publisher via scripts/assets.py.
+references/VisRAG_ICLR_2025.pdf
+tmp/
+runs/exploratoire/
+runs/final-01/
+runs/*.log
+!runs/text-repeat.log
+!runs/pilot-repeat.log
+runs/*/*.log
+runs/gpu-*/index/
+runs/gpu-*/*.py
+runs/ocr-*/ocr/
+runs/ocr-*/pages/*_degraded.png
+runs/ocr-03/pages/
+runs/ocr-order/pages/
+runs/ocr-arabic/pages/
+runs/text-*/*/*.png
+runs/text-*/*/*.tsv
+runs/text-*/*/*.txt
+
+# Publish numerical indexes and page/window metadata without page contents.
+!runs/final-02/original/index.json
+!runs/final-02/original/index.npy
+!runs/final-02/original/vis.npy
+!runs/final-02/degraded/index.json
+!runs/final-02/degraded/index.npy
+!runs/final-02/degraded/vis.npy

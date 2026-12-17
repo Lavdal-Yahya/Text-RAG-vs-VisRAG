@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "sans_p6": {
+      "reload_s": 0.0002144739992218092,
+      "sha256": "c9d7794b9d68254764285912103bdb0751e61c499e1545ec0c17c38879de9faa"
+    },
+    "vide": {
+      "reload_s": 0.0001580299976922106,
+      "sha256": "08c061067384206ded7ca582e4d97b2b2b7c1b187cce7837a8f825a255b1db5a"
+    }
+  },
+  "question_hash": "54f027aaff43833c9863a1047082f3fb5644877d6e62765311396a68183b2b2f",
+  "source_run": "text-01"
+}

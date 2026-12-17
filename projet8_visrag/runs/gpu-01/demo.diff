@@ -1,0 +1,30 @@
+--- visrag_scripts/demo/retriever/demo.py
++++ demo.py
+@@ -35,13 +35,13 @@
+     embeddings = F.normalize(reps, p=2, dim=1).detach().cpu().numpy()
+     return embeddings
+ 
+-model_name_or_path = "openbmb/VisRAG"
+-tokenizer = AutoTokenizer.from_pretrained(model_name_or_path, trust_remote_code=True)
+-model = AutoModel.from_pretrained(model_name_or_path,torch_dtype=torch.bfloat16, trust_remote_code=True).to("cuda")
++model_name_or_path = model_dir
++tokenizer = shared_tokenizer
++model = shared_model
+ model.eval()
+ 
+ 
+-script_dir = os.path.dirname(os.path.realpath(__file__))
++script_dir = upstream_images
+ queries = ["What does a dog look like?"]
+ passages = [
+     Image.open(os.path.join(script_dir, 'test_image/cat.jpeg')).convert('RGB'),
+@@ -52,7 +52,8 @@
+ queries = [INSTRUCTION + query for query in queries]
+ 
+ embeddings_query = encode(queries)
+-embeddings_doc = encode(passages)
++import numpy as np
++embeddings_doc = np.concatenate([encode([img]) for img in passages])
+ 
+ scores = (embeddings_query @ embeddings_doc.T)
+ print(scores.tolist())

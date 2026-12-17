@@ -1,0 +1,42 @@
+--- visrag_scripts/demo/visrag_pipeline/build_index.py
++++ build_index.py
+@@ -59,34 +59,8 @@
+         
+     print(f"Knowledge base built at {knowledge_base_path}")
+ 
+-model_path = 'openbmb/VisRAG-Ret'
+-
+-device = 'cuda'
+-
+-while(True):
+-    knowledge_base_path = input("Please enter the knowledge base path in which we build the index: ")
+-    if os.path.isabs(knowledge_base_path):
+-        break
+-    else:
+-        print("Invalid knowledge base path, please try again.")
+-os.makedirs(knowledge_base_path, exist_ok=True)
+-
+-while(True):
+-    pdf_dir = input("Enter the directory that contains the pdf files: ")
+-    if os.path.isdir(pdf_dir):
+-        break
+-    else:
+-        print("Invalid pdf directory, please try again.") 
+-
+-print("emb model load begin...")
+-tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
+-model = AutoModel.from_pretrained(model_path, trust_remote_code=True,
+-    attn_implementation='sdpa', torch_dtype=torch.bfloat16)
+-model.eval()
+-model.to(device)
+-print("emb model load success!")
+-
+-add_pdfs(pdf_dir)
+-
+-
+-
++model = shared_model
++tokenizer = shared_tokenizer
++knowledge_base_path = index_path
++os.makedirs(knowledge_base_path)
++add_pdfs(input_dir)
